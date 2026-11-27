@@ -1,0 +1,9 @@
+<nav class="breadcrumb" <%- attr('aria-label', 'breadcrumb.label') %>>
+  <ol class="breadcrumb__list">
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html" <%- i18n('nav.home') %>><%= t('nav.home') %></a></li>
+    <% crumbs.forEach(function (crumb) { %>
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="<%= crumb.href %>"><%= crumb.text %></a></li>
+    <% }); %>
+    <li class="breadcrumb__item" aria-current="page"><%= currentText %></li>
+  </ol>
+</nav>

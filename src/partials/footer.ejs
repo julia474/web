@@ -1,0 +1,29 @@
+<footer class="footer">
+  <div class="footer__brand">
+    <p class="footer__logo">CodePath</p>
+    <p class="footer__text" <%- i18n('footer.about') %>><%= t('footer.about') %></p>
+  </div>
+  <nav class="footer__nav" <%- attr('aria-label', 'footer.navLabel') %>>
+    <div class="footer__col">
+      <p class="footer__title" <%- i18n('footer.catalog') %>><%= t('footer.catalog') %></p>
+      <ul class="footer__list">
+        <% catalog.categories.forEach(function (category) { %>
+        <li class="footer__item"><a class="footer__link" href="list.html?category=<%= category.id %>"><%= category.name %></a></li>
+        <% }); %>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title" <%- i18n('footer.explore') %>><%= t('footer.explore') %></p>
+      <ul class="footer__list">
+        <li class="footer__item"><a class="footer__link" href="index.html" <%- i18n('nav.home') %>><%= t('nav.home') %></a></li>
+        <li class="footer__item"><a class="footer__link" href="list.html" <%- i18n('footer.allCourses') %>><%= t('footer.allCourses') %></a></li>
+        <li class="footer__item"><a class="footer__link" href="details.html" <%- i18n('footer.courseDetails') %>><%= t('footer.courseDetails') %></a></li>
+        <li class="footer__item"><a class="footer__link" href="form.html" <%- i18n('nav.enroll') %>><%= t('nav.enroll') %></a></li>
+      </ul>
+    </div>
+  </nav>
+  <address class="footer__contact">
+    <p class="footer__text"><span <%- i18n('footer.contact') %>><%= t('footer.contact') %></span> <a class="footer__link" href="mailto:hello@codepath.example">hello@codepath.example</a></p>
+  </address>
+  <p class="footer__copy"><small <%- i18n('footer.copy') %>><%= t('footer.copy') %></small></p>
+</footer>

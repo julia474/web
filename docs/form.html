@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enroll in a course | CodePath</title>
+  <meta name="description" content="Reserve your seat in an online IT course. Demo form, no real payment is taken.">
+
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+<header class="header">
+  <a class="header__logo" href="index.html">CodePath</a>
+  <nav class="nav" id="main-nav" aria-label="Main" data-i18n-aria-label="nav.label">
+    <ul class="nav__list">
+      
+      <li class="nav__item"><a class="nav__link" href="index.html" data-i18n="nav.home">Home</a></li>
+      
+      <li class="nav__item"><a class="nav__link" href="list.html" data-i18n="nav.courses">Courses</a></li>
+      
+      <li class="nav__item"><a class="nav__link" href="form.html" aria-current="page" data-i18n="nav.enroll">Enroll</a></li>
+      
+    </ul>
+  </nav>
+  <button class="header__burger" type="button" aria-label="Open menu" data-i18n-aria-label="nav.openMenu" aria-expanded="false" aria-controls="main-nav">
+    <span aria-hidden="true">&#9776;</span>
+  </button>
+</header>
+
+
+<main id="main">
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="breadcrumb.label">
+  <ol class="breadcrumb__list">
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html" data-i18n="nav.home">Home</a></li>
+    
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="list.html">Courses</a></li>
+    
+    <li class="breadcrumb__item" aria-current="page">Enroll</li>
+  </ol>
+</nav>
+
+  <h1 class="page__title" data-i18n="form.title">Enroll in a course</h1>
+  <p class="page__lead" data-i18n="form.lead">Complete the form to reserve your seat. This is a demo: no real payment is taken.</p>
+
+  <div class="enroll-layout">
+    <form class="apply" action="/enrollments" method="post" novalidate>
+      <input type="hidden" name="courseId" value="1">
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" data-i18n="form.details">Your details</legend>
+
+        <div class="field">
+          <label class="field__label" for="name" data-i18n="form.name">Full name</label>
+          <input class="field__input" id="name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="name" placeholder="Olena Shevchenko" data-i18n-placeholder="form.namePlaceholder" aria-describedby="name-error">
+          <p class="field__error" id="name-error" hidden data-i18n="form.nameError">Enter your full name (2 to 60 characters).</p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="email" data-i18n="form.email">Email</label>
+          <input class="field__input" id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com" data-i18n-placeholder="form.emailPlaceholder" aria-describedby="email-hint email-error">
+          <p class="field__hint" id="email-hint" data-i18n="form.emailHint">We will send the confirmation here.</p>
+          <p class="field__error" id="email-error" hidden data-i18n="form.emailError">Enter a valid email address.</p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="phone" data-i18n="form.phone">Phone number (optional)</label>
+          <input class="field__input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+380 00 000 0000" data-i18n-placeholder="form.phonePlaceholder">
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="level" data-i18n="form.level">Experience level</label>
+          <select class="field__input" id="level" name="level" required aria-describedby="level-error">
+            <option value="" data-i18n="form.levelPlaceholder">Select your level</option>
+            
+            <option value="beginner" data-i18n="level.beginner">Beginner</option>
+            
+            <option value="intermediate" data-i18n="level.intermediate">Intermediate</option>
+            
+            <option value="advanced" data-i18n="level.advanced">Advanced</option>
+            
+          </select>
+          <p class="field__error" id="level-error" hidden data-i18n="form.levelError">Select your experience level.</p>
+        </div>
+      </fieldset>
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" data-i18n="form.goalsLegend">Your goals</legend>
+        <div class="field">
+          <label class="field__label" for="goals" data-i18n="form.goals">What do you want to achieve?</label>
+          <textarea class="field__input" id="goals" name="goals" rows="4" maxlength="500" placeholder="For example: get my first junior front-end job" data-i18n-placeholder="form.goalsPlaceholder"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" data-i18n="form.agreements">Agreements</legend>
+        <div class="field field--check">
+          <input class="field__check" id="terms" name="terms" type="checkbox" value="yes" required aria-describedby="terms-error">
+          <label class="field__check-label" for="terms" data-i18n="form.terms">I agree to the terms and the privacy policy</label>
+          <p class="field__error" id="terms-error" hidden data-i18n="form.termsError">You must accept the terms to continue.</p>
+        </div>
+        <div class="field field--check">
+          <input class="field__check" id="updates" name="updates" type="checkbox" value="yes">
+          <label class="field__check-label" for="updates" data-i18n="form.updates">Send me course updates by email</label>
+        </div>
+      </fieldset>
+
+      <div class="apply__actions">
+        <a class="button button--secondary" href="details.html" data-i18n="form.cancel">Cancel</a>
+        <button class="button button--primary" type="submit" data-i18n="form.submit">Confirm enrollment</button>
+      </div>
+    </form>
+
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 class="summary__title" id="summary-title" data-i18n="summary.title">Order summary</h2>
+      
+<picture class="summary__media">
+  <source type="image/webp" srcset="data:image/webp;base64,UklGRgQKAABXRUJQVlA4IPgJAABQawCdASqAAmgBPnk8m0oko6MiIlGI6JAPCWdu9kAuAGCv4R2AxuNkhym05G5J+InYq/d6S9vP5gOez37nek8iroqW0hRgc95eumCPIY+1cVNKq3Ffl+etB9MEeRJOl0wuXUZF9cfV2qxHL1HAfBcLd3y57REh9PviaK957g3FWsEbw+YQqljSsjm7LwQV7Sb0uXG4GdWPw0ylQbNmBmKxDpgj0aRFzGFwsISsgP/jwR7+qJ48inOMd65KLlh1GtFWZzkPiGxM8MbSk/+/mMilBQWHS9N0BNfsYyJW5CoEDhPHppVYh0wR5ElLpJgOZnQydSlLEOkhT6FFN/jJOSVHpaz8sZ7MRFuMk3XmVNKrEOmCP5oA6OFLvId/C6Loui6Loui6Louihb5fa9r2va9r2vZEDpGpUUCf9iIcOU+QF8NR5Jsoe2LXtTHANvWxaR9MwSVE1hYsemCZS6x5JTSu1ESU0qgIMWdiNf43wUGm7N8UNQTXE0qsQ6YI8h2qgpUAmQDpgpG5H7qaQEeRJcLX2IdH4l5QSZC0CspAQEycSUBRSzKurseR5HkeRbnkeNCOlAviAWJYliWJYliWJYlaTKB/SLv2aHzAxfYwE7/pL8lDgEeRKyL9zbFYodTLcIkyhFo3ImAxxjTMdkppwb3hOwS5q3hOl8YpOTt0aKdfqWJweLsnskNQ9SGctcMBpPTLGRBbNb/wEjJbgLFZgC8pW+WG7b6ROqkj2akz5rPI9pEsWKmlXEKQPc7/QVZs6wcFtzyz/uSQRIHCwx6nX+2hNQgkJkJLVygRx7xjzGW4QCOYTlc8enmXvQZzgh20AeXPHphd6KArEffLWxSdVYiQsZuCDt2GiFQuQsgS/dt4po4y9dycqaY8Y2IYPK6wLrubEQ4Da5Jre8QcfP6aWLqM6vOAOga0x9aAV1/X3NJmqcVo69PXhV1Kpp2poSlUNQYhQxi2w6hCzOeUSC3GSCuNwpDIfyTkWVlqum6WpHXVL2IRjAfhDXYb5k9M69yvcqpc8eo1pw6dWG+ZPTK6fatS3zDMX6LHWlviY6XoYXBAUjdaHVf8TdMZ5UgwDTumvd+cdiWnQK00VWUb3gVWVgC13LIMqx4iFI7K5Otb4t9CmCjoztPiCDMfXECylLPh8TSu7gAA/vWJlWLmqSQyj9BjSasVnFJlCL6FVxsR/urTXengwuDhcQ7Z1xv9PC2k2GZUa4hQ01TrvAHG4c619adnw5wWOqq23DqLz57N9DnGYmAszaeEVk6sXV4HlLDjfOSPzCamgyPVM4gY8YFGxwoKknbwytPAu34LGLLHNFU1mQvjIutJIKEOEH9ZUnuYXoaZix53xNnEwaVODcXk2kbr61xqeZ9D0QvLTz7IirT7QRukGXiM/BvY7dcfurR4mG516P+WQU91yIjpj9OFmxJ8mC5YFpxemMTYJZMsJUSiTlv/4AvM9T33ukrVUt1x1xp2zoqdQckXGZ9FMA5LD/3qF0kE0a+VvJvQP5ERQOKmwGljmNI7S7Iaj2VwmiWHulUn60wp3ObnPzJGUk3TVDc1m1j2C8+pjofrBRZZf/MG3Uwt6dV45PFGD6OfhISVCGvfxfNUG7AWZmFWvrlr4kvo5xf70H7VkL4Xs0937jgnAyk+s5Mv6op64u3DpWNntYUkTBuVCJO8kRSTj0IjfwjF9ezgA6US+5PbEjvHKVkyXc9Ymmo+3TrqcFXTlX6pAYjd8i66nEEQgU2rAAAAAAAH49pztwJDTd4pyuGl7TpSB7GNX7rEpA9vwp/yygnikGXTmdxhuplnkooYHZYDDsEACiDIBE5KrSOZeoi31YlysOtpOHwKPyDudbLuz+dt3cPJSpNhZPBcWmXiX3LJ9Ip378A6ceAbayTd69ShDUX+0S1kVhrMeUnn/4rs1eUlpsgEHWEhhsvyyStmTZtjfd4wF1f5rE45Kybi474UrH5fmcXHkeyF4FQ95LW4iA8j1QGO09FGT47tLFANZ+GBMpTG+Vxc+TUAEMDH6I0QAv4jU8r8T+DLCUQSBwF30CNJO3fk+s4E5Otu4233iPALOY7SiKqw3wOw5rvoASgvT6P/ZxAXYx+SUgEZev2MPd4ggpYar+lbW+9AL5+r40qRkAAPIjXnndrptQTDuNISDwOaCJqceh7SqRy05QBZ2mW07ZAAAL00hEJ/DrRZvnhcoxxBmNO0mu+4IlSQMUr+cwAkGjSrgxR25O9gyhkXZiU/3e+5bVuncEFraKE3SPh4z0TYk+gQcDPsEACqKgDVEfrYF7ejL4g8v+YLrO8DIP2Nk+tahSJMl3MBnZh9P+TI28W4mV71P7bYGLbdTgGACkeKp2OI5oFRmFdctrp15aAe9fG92f5a2T1htrX4ddmk7FatU5qK73ivpM2c6Dtobqv09Onl7jC8RimBspAQzS+5a7rFoRzGbTr5G8UDf2POHxzgN/Ek1aN/jSEsvmPHq93gSLWEEoW+Wi/+fV2uwOtzRTv27zJXtMd0pi0K29DjLjwuCBdTsIrTfVxSPhaPGgdaM4xQ/7D+c3V+wbmTp80ChkgZ137AaasqFrJDqxw3WQOyY7uqLp52qgMUq5G57VWZfNhm8uS9u7TuEdHQdxRtQM783ejZhX7vL+FvjHZTJP0zjzoL06Hubj+9vKYS6cUeS6Mwhdo5rwizx7WGu7cOqOaPxKxK0wvQWlU9s+hpxFrAgwRUbkZqtn9l/80fL9yAC8hEilf1iAjmhPICNZjSVvPGnbgWJBygXJdGRV6yC1Wz1543u3+Vf8GKoXOYayfm+xfQi3WQMJEmicwZYTjNYdwIGGYQtRg+GNyK258fusUxfoD7U0tQnku9E3kZEAO4hi8zKAs31Ew3BgWCjMFOCrkntFAjHbSiceOIItOUbBJJ3OMCYX7eN9tl0h0VmbbcVi/AAas0EJ7lVp+zWWwlXeQx35ScqHzl503n/wPPtbcykaUpVtgc/bgciVxkI8MraAIcEb8ZadtKxG1sIYhvzIfa5uK7F+DrvPkMm2GaT+xq0B0qqucrlTeAfEeo15AAIPn4GreCloDr+pgYlwLcudUqjbQUj3gaWfb1nEahat7gd1WZFtjtclEK091fPJgKmGWp0RknG9SGkiISSYGysaqk9SnvPwMJ+msGm2xJsA6z4YbzWG9Rfr8MspiSPwsZ0P28HpcvGm2fB2Sy28XkqZ2XKBCSH03vf6UfGccZRg+DmrJsq0KhVKKYd4etZgKpoteSHXM5dbJ2CAt7hmSnhZWC+QtRpTEcZLt1ud9FdKJJ2eKm6F4eCMfVPpEyPYeB/10ktSB1hLoiUxKFmW6+DDjUgkplhICoJ/o5nECdYhyTYI9HWNp6qFjTM7cTLBT6k4nLraIwrvFXGcjDGW2wHSGKhbQiuGAAAA== 640w, ./assets/course-1-960-ptJpcqhj.webp 960w, ./assets/course-1-1280-KEN-msrA.webp 1280w" sizes="(min-width: 1280px) 336px, (min-width: 768px) 30vw, 100vw">
+  <img class="summary__img" src="./assets/course-1-640-BlUmJX0d.jpg" srcset="./assets/course-1-640-BlUmJX0d.jpg 640w, ./assets/course-1-960-Btam0-ao.jpg 960w, ./assets/course-1-1280-FT3fv7Qh.jpg 1280w" sizes="(min-width: 1280px) 336px, (min-width: 768px) 30vw, 100vw" width="640" height="360" alt="" loading="lazy">
+</picture>
+
+      <p class="summary__course">Responsive Web Design with HTML &amp; CSS</p>
+      <p class="summary__meta">Anna Petrenko · 12 h · Beginner</p>
+      <dl class="summary__list">
+        <div class="summary__row"><dt data-i18n="summary.price">Course price</dt><dd>$49</dd></div>
+        <div class="summary__row"><dt data-i18n="summary.discount">Discount</dt><dd>$0</dd></div>
+        <div class="summary__row summary__row--total"><dt data-i18n="summary.total">Total</dt><dd>$49</dd></div>
+      </dl>
+      <p class="summary__note" data-i18n="summary.demo">Demo only: no payment is processed.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <p class="footer__logo">CodePath</p>
+    <p class="footer__text" data-i18n="footer.about">Practical online courses for future web, data and cloud engineers.</p>
+  </div>
+  <nav class="footer__nav" aria-label="Footer" data-i18n-aria-label="footer.navLabel">
+    <div class="footer__col">
+      <p class="footer__title" data-i18n="footer.catalog">Catalog</p>
+      <ul class="footer__list">
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=web-development">Web development</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=data-ai">Data &amp; AI</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=cloud-devops">Cloud &amp; DevOps</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=cybersecurity">Cybersecurity</a></li>
+        
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title" data-i18n="footer.explore">Explore</p>
+      <ul class="footer__list">
+        <li class="footer__item"><a class="footer__link" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li class="footer__item"><a class="footer__link" href="list.html" data-i18n="footer.allCourses">All courses</a></li>
+        <li class="footer__item"><a class="footer__link" href="details.html" data-i18n="footer.courseDetails">Course details</a></li>
+        <li class="footer__item"><a class="footer__link" href="form.html" data-i18n="nav.enroll">Enroll</a></li>
+      </ul>
+    </div>
+  </nav>
+  <address class="footer__contact">
+    <p class="footer__text"><span data-i18n="footer.contact">Questions? Write to us:</span> <a class="footer__link" href="mailto:hello@codepath.example">hello@codepath.example</a></p>
+  </address>
+  <p class="footer__copy"><small data-i18n="footer.copy">© 2026 CodePath. Educational project, no real payments.</small></p>
+</footer>
+
+</body>
+</html>

@@ -1,23 +1,70 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Labs Starter</title>
+<%- include('partials/head', { title: t('home.meta.title'), description: t('home.meta.description') }) %>
 </head>
 <body>
-  <header class="u-header">
-    <nav class="u-nav">
-      <a href="#" class="u-logo">MySite</a>
-      <ul class="u-menu">
-        <li><a href="#/home">Home</a></li>
-        <li><a href="#/list">List</a></li>
-        <li><a href="#/about">About</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main id="app"></main>
-  <footer class="u-footer">© 2025</footer>
-  <script type="module" src="/src/js/main.js"></script>
+<%- include('partials/header', { active: 'home' }) %>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__content">
+      <p class="hero__badge" <%- i18n('home.badge') %>><%= t('home.badge') %></p>
+      <h1 class="hero__title" id="hero-title" <%- i18n('home.title') %>><%= t('home.title') %></h1>
+      <p class="hero__text" <%- i18n('home.text') %>><%= t('home.text') %></p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="list.html" <%- i18n('home.browse') %>><%= t('home.browse') %></a>
+        <a class="button button--secondary" href="#why" <%- i18n('home.how') %>><%= t('home.how') %></a>
+      </div>
+    </div>
+    <picture class="hero__media">
+      <source media="(min-width: 768px)" type="image/webp" srcset="assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-1920.webp 1920w" sizes="(min-width: 1280px) 588px, 50vw" width="1280" height="640">
+      <source media="(min-width: 768px)" srcset="assets/img/hero-wide-1280.jpg 1280w, assets/img/hero-wide-1920.jpg 1920w" sizes="(min-width: 1280px) 588px, 50vw" width="1280" height="640">
+      <source type="image/webp" srcset="assets/img/hero-narrow-360.webp 360w, assets/img/hero-narrow-720.webp 720w" sizes="100vw" width="360" height="480">
+      <img class="hero__img" src="assets/img/hero-narrow-360.jpg" srcset="assets/img/hero-narrow-360.jpg 360w, assets/img/hero-narrow-720.jpg 720w" sizes="100vw" width="360" height="480" alt="" loading="eager">
+    </picture>
+  </section>
+
+  <section class="categories" aria-labelledby="categories-title">
+    <h2 class="section__title" id="categories-title" <%- i18n('home.categories.title') %>><%= t('home.categories.title') %></h2>
+    <ul class="category-list">
+      <% catalog.categories.forEach(function (category) { %>
+      <li class="category-list__item category">
+        <h3 class="category__title"><%= category.name %></h3>
+        <p class="category__count"><%= category.count %> <%= t('home.categories.courses') %></p>
+        <a class="category__link" href="list.html?category=<%= category.id %>" <%- i18n('home.categories.explore') %>><%= t('home.categories.explore') %></a>
+      </li>
+      <% }); %>
+    </ul>
+  </section>
+
+  <section class="featured" aria-labelledby="featured-title">
+    <div class="featured__head">
+      <h2 class="section__title" id="featured-title" <%- i18n('home.featured.title') %>><%= t('home.featured.title') %></h2>
+      <a class="button button--secondary" href="list.html" <%- i18n('home.featured.all') %>><%= t('home.featured.all') %></a>
+    </div>
+    <ul class="card-list">
+      <% [0, 2, 4].forEach(function (index) { %>
+      <li class="card-list__item">
+        <%- include('partials/card', { course: catalog.courses[index], sizes: '(min-width: 1280px) 384px, (min-width: 768px) 30vw, 100vw' }) %>
+      </li>
+      <% }); %>
+    </ul>
+  </section>
+
+  <section class="why" id="why" aria-labelledby="why-title">
+    <h2 class="section__title" id="why-title" <%- i18n('home.why.title') %>><%= t('home.why.title') %></h2>
+    <ul class="why__list">
+      <% ['projects', 'mentors', 'certificates'].forEach(function (item) { %>
+      <li class="why__item">
+        <h3 class="why__title" <%- i18n('home.why.' + item + '.title') %>><%= t('home.why.' + item + '.title') %></h3>
+        <p class="why__text" <%- i18n('home.why.' + item + '.text') %>><%= t('home.why.' + item + '.text') %></p>
+      </li>
+      <% }); %>
+    </ul>
+  </section>
+</main>
+
+<%- include('partials/footer') %>
 </body>
 </html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<%
+const course = catalog.courses[0];
+const details = catalog.courseDetails[course.id];
+const category = catalog.categories.find(function (c) { return c.id === course.category; });
+const courseJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: course.title,
+  description: details.summary,
+  inLanguage: 'en',
+  educationalLevel: course.level,
+  timeRequired: 'PT' + course.hours + 'H',
+  provider: { '@type': 'Organization', name: 'CodePath' },
+  aggregateRating: { '@type': 'AggregateRating', ratingValue: course.rating, reviewCount: course.reviews },
+  offers: { '@type': 'Offer', price: details.price, priceCurrency: 'USD' },
+  hasCourseInstance: {
+    '@type': 'CourseInstance',
+    courseMode: 'online',
+    instructor: { '@type': 'Person', name: details.instructor.name }
+  }
+};
+%><html lang="en">
+<head>
+<%- include('partials/head', { title: course.title + ' | CodePath', description: details.summary }) %>
+  <script type="application/ld+json">
+<%- JSON.stringify(courseJsonLd, null, 2) %>
+  </script>
+</head>
+<body>
+<%- include('partials/header', { active: 'details' }) %>
+
+<main id="main">
+  <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: course.title }) %>
+
+  <div class="course-layout">
+    <article class="course">
+      <header class="course__header">
+        <p class="course__category"><%= category.name %></p>
+        <h1 class="course__title"><%= course.title %></h1>
+        <p class="course__summary"><%= details.summary %></p>
+        <p class="course__rating"><%= course.rating.toFixed(1) %> <%= t('card.rating') %> · <%= course.reviews.toLocaleString('en-US') %> <%= t('card.reviews') %></p>
+        <p class="course__updated"><span <%- i18n('details.updated') %>><%= t('details.updated') %></span> <time datetime="<%= details.updated %>"><%= details.updatedLabel %></time></p>
+      </header>
+
+      <%- include('partials/picture', { base: course.image, widths: [640, 960, 1280], ratio: 9 / 16, block: 'course', sizes: '(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw', loading: 'eager', alt: '' }) %>
+
+      <section class="course__section" aria-labelledby="learn-title">
+        <h2 class="course__heading" id="learn-title" <%- i18n('details.learn.title') %>><%= t('details.learn.title') %></h2>
+        <ul class="course__list">
+          <% details.learn.forEach(function (item) { %>
+          <li class="course__list-item"><%= item %></li>
+          <% }); %>
+        </ul>
+      </section>
+
+      <section class="course__section syllabus" aria-labelledby="syllabus-title">
+        <h2 class="course__heading" id="syllabus-title" <%- i18n('details.syllabus.title') %>><%= t('details.syllabus.title') %></h2>
+        <figure class="syllabus__figure">
+          <%- include('partials/picture', { base: 'roadmap', widths: [640, 1280], ratio: 560 / 1280, block: 'syllabus', sizes: '(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw', loading: 'lazy', alt: 'Course roadmap in four steps: HTML with 8 lessons, CSS layout with 12 lessons, responsive design with 10 lessons and a final project with 6 lessons' }) %>
+          <figcaption class="syllabus__caption" <%- i18n('details.syllabus.map') %>><%= t('details.syllabus.map') %></figcaption>
+        </figure>
+        <table class="syllabus__table">
+          <caption <%- i18n('details.syllabus.caption') %>><%= t('details.syllabus.caption') %></caption>
+          <thead>
+            <tr>
+              <th scope="col" <%- i18n('details.syllabus.module') %>><%= t('details.syllabus.module') %></th>
+              <th scope="col" <%- i18n('details.syllabus.lessons') %>><%= t('details.syllabus.lessons') %></th>
+              <th scope="col" <%- i18n('details.syllabus.duration') %>><%= t('details.syllabus.duration') %></th>
+            </tr>
+          </thead>
+          <tbody>
+            <% details.modules.forEach(function (module, index) { %>
+            <tr>
+              <th scope="row"><%= index + 1 %>. <%= module.title %></th>
+              <td><%= module.lessons %></td>
+              <td><%= module.duration %></td>
+            </tr>
+            <% }); %>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="course__section instructor" aria-labelledby="instructor-title">
+        <h2 class="course__heading" id="instructor-title" <%- i18n('details.instructor.title') %>><%= t('details.instructor.title') %></h2>
+        <%- include('partials/picture', { base: 'avatar', widths: [128, 256], ratio: 1, block: 'instructor', sizes: '64px', loading: 'lazy', alt: '' }) %>
+        <h3 class="instructor__name"><%= details.instructor.name %></h3>
+        <p class="instructor__meta"><%= details.instructor.role %> · <%= details.instructor.courses %> <%= t('details.instructor.courses') %> · <%= details.instructor.students %> <%= t('details.instructor.students') %></p>
+        <p class="instructor__bio"><%= details.instructor.bio %></p>
+      </section>
+
+      <section class="course__section reviews" aria-labelledby="reviews-title">
+        <h2 class="course__heading" id="reviews-title" <%- i18n('details.reviews.title') %>><%= t('details.reviews.title') %></h2>
+        <ul class="reviews__list">
+          <% details.reviews.forEach(function (review) { %>
+          <li class="reviews__item">
+            <article class="review">
+              <h3 class="review__author"><%= review.author %></h3>
+              <p class="review__rating"><%= review.rating %> <%= t('card.rating') %></p>
+              <p class="review__text"><%= review.text %></p>
+              <p class="review__date"><time datetime="<%= review.date %>"><%= review.dateLabel %></time></p>
+            </article>
+          </li>
+          <% }); %>
+        </ul>
+      </section>
+    </article>
+
+    <aside class="enroll" aria-labelledby="enroll-title">
+      <h2 class="enroll__title" id="enroll-title" <%- i18n('enroll.title') %>><%= t('enroll.title') %></h2>
+      <p class="enroll__price"><data value="<%= details.price %>">$<%= details.price %></data></p>
+      <p class="enroll__note" <%- i18n('enroll.note') %>><%= t('enroll.note') %></p>
+      <a class="button button--primary" href="form.html" <%- i18n('enroll.button') %>><%= t('enroll.button') %></a>
+      <button class="button button--secondary" type="button" aria-pressed="false" <%- i18n('enroll.favorite') %>><%= t('enroll.favorite') %></button>
+      <dl class="facts">
+        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.duration') %>><%= t('facts.duration') %></dt><dd class="facts__value"><%= course.hours %> h</dd></div>
+        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.lessons') %>><%= t('facts.lessons') %></dt><dd class="facts__value"><%= details.lessons %></dd></div>
+        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.level') %>><%= t('facts.level') %></dt><dd class="facts__value"><%= course.level %></dd></div>
+        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.language') %>><%= t('facts.language') %></dt><dd class="facts__value"><%= details.language %></dd></div>
+        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.certificate') %>><%= t('facts.certificate') %></dt><dd class="facts__value" <%- i18n('facts.certificateValue') %>><%= t('facts.certificateValue') %></dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
+</body>
+</html>

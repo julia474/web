@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Web Design with HTML &amp; CSS | CodePath</title>
+  <meta name="description" content="Build modern, accessible and responsive websites from scratch. Learn semantic HTML, Flexbox, Grid and mobile-first CSS by creating three real projects.">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Responsive Web Design with HTML & CSS",
+  "description": "Build modern, accessible and responsive websites from scratch. Learn semantic HTML, Flexbox, Grid and mobile-first CSS by creating three real projects.",
+  "inLanguage": "en",
+  "educationalLevel": "Beginner",
+  "timeRequired": "PT12H",
+  "provider": {
+    "@type": "Organization",
+    "name": "CodePath"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "reviewCount": 1240
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": 49,
+    "priceCurrency": "USD"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "instructor": {
+      "@type": "Person",
+      "name": "Anna Petrenko"
+    }
+  }
+}
+  </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+<header class="header">
+  <a class="header__logo" href="index.html">CodePath</a>
+  <nav class="nav" id="main-nav" aria-label="Main" data-i18n-aria-label="nav.label">
+    <ul class="nav__list">
+      
+      <li class="nav__item"><a class="nav__link" href="index.html" data-i18n="nav.home">Home</a></li>
+      
+      <li class="nav__item"><a class="nav__link" href="list.html" aria-current="true" data-i18n="nav.courses">Courses</a></li>
+      
+      <li class="nav__item"><a class="nav__link" href="form.html" data-i18n="nav.enroll">Enroll</a></li>
+      
+    </ul>
+  </nav>
+  <button class="header__burger" type="button" aria-label="Open menu" data-i18n-aria-label="nav.openMenu" aria-expanded="false" aria-controls="main-nav">
+    <span aria-hidden="true">&#9776;</span>
+  </button>
+</header>
+
+
+<main id="main">
+  <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="breadcrumb.label">
+  <ol class="breadcrumb__list">
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html" data-i18n="nav.home">Home</a></li>
+    
+    <li class="breadcrumb__item"><a class="breadcrumb__link" href="list.html">Courses</a></li>
+    
+    <li class="breadcrumb__item" aria-current="page">Responsive Web Design with HTML &amp; CSS</li>
+  </ol>
+</nav>
+
+
+  <div class="course-layout">
+    <article class="course">
+      <header class="course__header">
+        <p class="course__category">Web development</p>
+        <h1 class="course__title">Responsive Web Design with HTML &amp; CSS</h1>
+        <p class="course__summary">Build modern, accessible and responsive websites from scratch. Learn semantic HTML, Flexbox, Grid and mobile-first CSS by creating three real projects.</p>
+        <p class="course__rating">4.8 rating · 1,240 reviews</p>
+        <p class="course__updated"><span data-i18n="details.updated">Last updated</span> <time datetime="2026-02-10">Feb 10, 2026</time></p>
+      </header>
+
+      
+<picture class="course__media">
+  <source type="image/webp" srcset="data:image/webp;base64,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 640w, ./assets/course-1-960-ptJpcqhj.webp 960w, ./assets/course-1-1280-KEN-msrA.webp 1280w" sizes="(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw">
+  <img class="course__img" src="./assets/course-1-640-BlUmJX0d.jpg" srcset="./assets/course-1-640-BlUmJX0d.jpg 640w, ./assets/course-1-960-Btam0-ao.jpg 960w, ./assets/course-1-1280-FT3fv7Qh.jpg 1280w" sizes="(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw" width="640" height="360" alt="" loading="eager">
+</picture>
+
+
+      <section class="course__section" aria-labelledby="learn-title">
+        <h2 class="course__heading" id="learn-title" data-i18n="details.learn.title">What you will learn</h2>
+        <ul class="course__list">
+          
+          <li class="course__list-item">Structure pages with semantic HTML5 elements</li>
+          
+          <li class="course__list-item">Lay out pages with Flexbox and CSS Grid</li>
+          
+          <li class="course__list-item">Make interfaces responsive with mobile-first breakpoints</li>
+          
+          <li class="course__list-item">Check color contrast and keyboard accessibility</li>
+          
+        </ul>
+      </section>
+
+      <section class="course__section syllabus" aria-labelledby="syllabus-title">
+        <h2 class="course__heading" id="syllabus-title" data-i18n="details.syllabus.title">Syllabus</h2>
+        <figure class="syllabus__figure">
+          
+<picture class="syllabus__media">
+  <source type="image/webp" srcset="./assets/roadmap-640-CmOCQyI1.webp 640w, ./assets/roadmap-1280-BEarscRB.webp 1280w" sizes="(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw">
+  <img class="syllabus__img" src="./assets/roadmap-640-C29zq5fm.jpg" srcset="./assets/roadmap-640-C29zq5fm.jpg 640w, ./assets/roadmap-1280-BEiYkQHN.jpg 1280w" sizes="(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw" width="640" height="280" alt="Course roadmap in four steps: HTML with 8 lessons, CSS layout with 12 lessons, responsive design with 10 lessons and a final project with 6 lessons" loading="lazy">
+</picture>
+
+          <figcaption class="syllabus__caption" data-i18n="details.syllabus.map">Course roadmap</figcaption>
+        </figure>
+        <table class="syllabus__table">
+          <caption data-i18n="details.syllabus.caption">Course modules, lessons and duration</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="details.syllabus.module">Module</th>
+              <th scope="col" data-i18n="details.syllabus.lessons">Lessons</th>
+              <th scope="col" data-i18n="details.syllabus.duration">Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <th scope="row">1. HTML fundamentals</th>
+              <td>8</td>
+              <td>2 h</td>
+            </tr>
+            
+            <tr>
+              <th scope="row">2. CSS layout: Flexbox and Grid</th>
+              <td>12</td>
+              <td>4 h</td>
+            </tr>
+            
+            <tr>
+              <th scope="row">3. Responsive design</th>
+              <td>10</td>
+              <td>3 h</td>
+            </tr>
+            
+            <tr>
+              <th scope="row">4. Final project</th>
+              <td>6</td>
+              <td>3 h</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </section>
+
+      <section class="course__section instructor" aria-labelledby="instructor-title">
+        <h2 class="course__heading" id="instructor-title" data-i18n="details.instructor.title">Instructor</h2>
+        
+<picture class="instructor__media">
+  <source type="image/webp" srcset="data:image/webp;base64,UklGRqICAABXRUJQVlA4IJYCAADQEACdASqAAIAAPm02lUikIyGhJhQIoIANiWUAwnjZQCp0G2Au5gj9c4e2GFib635D1QM1vwQWQFyNgeuMdR2B1Mw4uc/SHBOrzRAzFr76jGXF6Rqmg3nOiF7K3qXNiCvuahESTEQXa1biefbgsur8bMB1wfyYB+rwu+ZAgUegSST5azhyezQ5toQg7//MAAD+8lNpLVszKv/wQXzr+Ps7peZZ6VgerQHR3MBYOXHYVJ7lMG1fWmHmKklwdckukVCs7WuP77bGDMm/wdh7ErIyuNovI1K+jD6iEUKm9H9jCbKloytU9/HZ4NFgD2tNruCocFfQQcuEdhvvTm2N4MEUsFS/zLjoIFSFDHwhe5QT8i7DBWHyRP4djvxVfqj6N23pZJg3Hq5tSBpyj2uyEVpLf/HmBuyxUSwnOMjyQ3iIS8vX3jXRwDREhq8r/E7Mf9vZcro9xTcT5ymP4+ZcB2KVG08DQ4J4ID39Xym9JCegTzQd/znkWMqPUUWX/4zHsqxpR1o4vhW+LcDszvGiEAbEoTmxIexYAQtg24Np/c0F3rE5zxEnCKG2HaBu/0feEDO7dnhiRMpC0fFiQ0C6O488ZPISaROtG/McPomkNRu5TQW+6EmnaRPh3Rj8VWymlv4VRyqkteMbDLrjAcVkqFW6RcsluUKlmNNRuXoR4pGEWC+3yvvuMlGbSm3Ah+wbZf26bg+8zKU1uHWH2yNzP/tt4AwQr6KMM7XbWbOKQ4MESkRe0aSew+JImkl/5wmrJIbfJuk+gAdiqYzUBL7V7ABcuWmfZtbHbmkNrDppQ0Abjb8SvQ3wEK2ZOcV0MCKfUFwWptZ4zj4Wq1Lsk6DHz2L/2gNkLz0GsP/K5aMkokrFaFOBvRwAAA== 128w, data:image/webp;base64,UklGRmAFAABXRUJQVlA4IFQFAACQJwCdASoAAQABPm02mkikIyKhJFYoOIANiWdu4EHuAfJ/fzMh/CA/l/rbEzHYzHzxzkds75gPNU9D+89707kMUNMqdgRpPvzEIeM2PZgLAWAr3mPD0Lz5+VNHgLbYexRRZ6iKZ2Ub9IE576EVmZr51wBfg6oLap3neoe37jm5a3n/tp8UPsnwAHYJQ0l3HO1wAFwfxx8tnhnLZcY3jYo9vg9mz9woCLnf+VDB65ZFibR3ZXAvv7aTvOzC8EOy/SR4+PK/3mJNokcBuLVlcYzZNjgfmVyOTN0ItTlr+mLzEs9qoPGtLcR5LgxUgml7sSk0VbLiHOzcJhIvICR3sDrz2qU/0ORIQovXeIbccyFo17nhkTNBZesBrwwLnhVJ4cC6Br82jFlR1gXXlROQd/55RZKpc7DXQtqJvJ3Ka+0NzPF39K4AAP7y1rdA5v/H//gSf7Lv9G9k3HyplguYiWf/Qcz2vcPTcGt8k4oBe7O8tSdCMYvJKaO9TchnNbIEbhBMesiquLhodLoJOKzf2SVBOY963AwfwDKIkE+ZyMlSKvIlmNwkrA5hriVhXu/VY5Cr8jA2UZjhYCKUMYM8/R9pTi3ZUptNtaMkh2IMRQfC+G6jXOCXFDBxuY9THa9XaT8J/sFxerlqv4qOTS+a6Ltfc7EDzCJpHy0OxoW4w9m9ATk5OIQ8bWOLdFUuyeG0Uc4fQQClyZs8rhPsilo4mAxtM0TYQJSll2pOiOKlrBRfzo/aP+zZH6f9hp+281kC1cATZFkgsM1L3na48rfFKakdH4kLwxBSKly7XXzze9c/mjjjMNHq4/7H81yGWEIB0ecyBvNHfuE8e/nP19E4cLxQl8D6fwK1XuFEH/RE7kPxhnJq3hkxzMH64dx/3Y9J32zdbv3zW6UladoOduqXsjj2RE951pOzwEuJnGJt9ZRhoyVn0TtzOqfMtG74pUd5LL8iWHhi2e70eCYijpq8tFm8y7Zdx/2II2eFaH0O6YBj5pyPxXBMwoVM3/ksAi4/54L/e+8piiXj+/P3viNePh0Frbh4qFkw1YD2sfOGvCm5ubutJPhTxW/J4clAPmcpxe+gDhkMlUgUUlCteHLhrVE/+zkqPNgMJcHSYYWELBs4u+LhisYUhUeRMNWcVHcLD+gejNssTRvC8rgh4Ig6bdu4kt5Uh1qFJT5h+JSFEe3b15wZOj0ZGLa9mQF6PZc4ilxWTf0Woni+GkgBxni58CDAt/C/kl8bUK+Cp0AKa6ejgk9Flx9CY2KQZvOsJ1Nv7BLavtMyurTps2zdmgxFL4s5/LVq+YAAE5dtzhGAXnnNCoTeGz3BxeEtaj2R39FNwOePdqaVJcayAulvIA2H3gVR2bMGbonVAsl236ZohCEyhLXJiXm5+WhfmsQS8bpqkVuq4eJgWqi/FcrR3Q+oYYy/d5TgV7XAqwZ5Kv3w/oc/HwhyRTiLmZtjdPyB61PXX6fiKtY7Ly7sDHbxpd3ri+MIAc5u8VALds16Me9B1McO9+wobbuZTPEjVhO6Rd1ddQrCRkbDyCEjzhpVO2p8EJBNGl/+J5PZsBP6S2qxSvdxBoaCNqi24zD60zO54PVanRcjc/ICpZPM3UC5T0G+jcZwAYn7LAw1pfCfhlaixy1dW2RUQZaQww5tkmJwz1T+DRiioku0AShI8F78YGm9lxXi7xc/lyqoR4sLL/VvcfDau0yF/CQTp3FCoQ6GeckrDhr2ybSvb6sUicsqAFlqIApPZl/R4GesDozKlnyL8qfmagslfkHHLz7tPT23X0VZNaPyHX/3lgryT4ppjmRhDsXgRBAAAA== 256w" sizes="64px">
+  <img class="instructor__img" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACAAIADASIAAhEBAxEB/8QAGwAAAwADAQEAAAAAAAAAAAAAAAECBAUGAwf/xAA4EAACAgECBAIFCgYDAAAAAAAAAQIDBAURBhIhMROxFEFRcYEHFTI1YYKDkaHBIiMlVWLRcpPh/8QAGgEBAQADAQEAAAAAAAAAAAAAAwIBBAUABv/EAB8RAQEAAgMBAQADAAAAAAAAAAEAAgMEETEhEhMiQf/aAAwDAQACEQMRAD8A+ttksbJZvhfYQyQYmIFMNksGJsQLEmyWNsliBTDZLYNktiBTDJY2S2IFiGSxslsQKZMTYMTECm3DJbGyTihbcEtjbJYoUyYmDZLECmGyWDYmxAsSbJbGyWIFMMkbJYgUsNkgxMQLEmJgxNiBTbdsTGyWzihbbJibBiYoUsmyWNsujEyMpyWPRbc49+SLlt+RZ89pXr28WyWzJv0/Mxq/EuxL6oJ7c062kYrYmPT5SZD5DJbPWjHuyp+HRVZbPbflhFt7Ht8zan/b8v8A6pF9h60uYethslsyrtNzqIOVuFk1x9sqpJeRib+sXHp8pEfJMTBiYoXpMlsbJbEClty2SwbE2cULbZNksbZLECmGd3wXhejaU8iS2lkS5vurov3fxOGopnlX10V/TskoL3t7H0jUrIaRoVzr6Kmnkh79tka/Lfhgf7c7n5qGs9Z5ldWu6LbGp7xvrfI/tXb9UfL5JptNbNdGvYd7wNl+NpU8dveWPNr7r6r9zl+K8H0DWr0ltC7+bH49/wBdyuJ/TZlqo4j/AB7MtVlcDP8Arn4M/NHWa7xBToKpdtNlvjOSXI10229vvOS4G+vPwZ+aNj8om7hgbb97PKJjbrM+SY5edR78DPkmOXnVs9K4xwNUyY43JbRbPpBWJbSfs3XrNVxvoFFeP8541arkpJXRitlJPope/fzOf4d07JztWxvBrny12RnOe3SKT37nccZ3Qp4dylJ9bOWEV7W5L/TPZYGjfia332nLA07sTW+3zFibBsls7gXShktjbJbECltwxMGyWcULahslg2JsQLFv+C8L0nVnfJbwx4833n0X7nYazpUdYxFjTusqhzKTcEt3t6upr+DMH0XSFdJbTyJOz4dl/v4nM8TaxkXazkRpyLoV1PwkoTaXTu+n27mi45btz+Xrq5GZlv5D+Xrq6zROG6tEvssqybrFZHlcZpbd+j6Gu49wPFwacyK/iplyyf8AjL/3b8zkKtWzqbYWLLyG4SUtnZJp7Pt3PpmRXVrOkyguteTV0fs3W6Z7Zjnp2Y7Mnujbjnp2Y7Mnu4jgb69/Bn5o7PV9bwtGVTzHNeLuo8sObttv5nG8EwnVxDOuaanCqcZL2NNJmw+Ub6GB/wArPKIu7WbOSYviVb8DZyDF86s63j3Sa4N1xyLJeqKr28zj9f4iyNeui5xVVFf0Kk99vtb9bNU2Js6Gjh69T+sT7bWvja9b2eyZLY2S2boTMmxMGyWKFLblsljbJZxAtpk2S2NslsQLF6LKyIpRjfckuyVjW36nlJtttvdsGSJiU/IKWVfCKjC+6KXZKxpL9SGyRA7paldZCbnGycZvvJSab+Irb7bdvEtsnt25pN7fmQxMQxpkyWxslsULDDZLYNiYoUsmyWNslsQLFuWyWwbJbOIFtQyWNktiBYhksbJbECmTEwYmIFMmJsGS2KFiGS2NslsQKWTZLG2SxAphsljZLECw24bJbGyTihbUMkbJYgUsNkgxMQLEmJgxNiBTJktjZLECwybEwbJYoUsNktjZLECmTEwbExApv//Z" srcset="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACAAIADASIAAhEBAxEB/8QAGwAAAwADAQEAAAAAAAAAAAAAAAECBAUGAwf/xAA4EAACAgECBAIFCgYDAAAAAAAAAQIDBAURBhIhMROxFEFRcYEHFTI1YYKDkaHBIiMlVWLRcpPh/8QAGgEBAQADAQEAAAAAAAAAAAAAAwIBBAUABv/EAB8RAQEAAgMBAQADAAAAAAAAAAEAAgMEETEhEhMiQf/aAAwDAQACEQMRAD8A+ttksbJZvhfYQyQYmIFMNksGJsQLEmyWNsliBTDZLYNktiBTDJY2S2IFiGSxslsQKZMTYMTECm3DJbGyTihbcEtjbJYoUyYmDZLECmGyWDYmxAsSbJbGyWIFMMkbJYgUsNkgxMQLEmJgxNiBTbdsTGyWzihbbJibBiYoUsmyWNsujEyMpyWPRbc49+SLlt+RZ89pXr28WyWzJv0/Mxq/EuxL6oJ7c062kYrYmPT5SZD5DJbPWjHuyp+HRVZbPbflhFt7Ht8zan/b8v8A6pF9h60uYethslsyrtNzqIOVuFk1x9sqpJeRib+sXHp8pEfJMTBiYoXpMlsbJbEClty2SwbE2cULbZNksbZLECmGd3wXhejaU8iS2lkS5vurov3fxOGopnlX10V/TskoL3t7H0jUrIaRoVzr6Kmnkh79tka/Lfhgf7c7n5qGs9Z5ldWu6LbGp7xvrfI/tXb9UfL5JptNbNdGvYd7wNl+NpU8dveWPNr7r6r9zl+K8H0DWr0ltC7+bH49/wBdyuJ/TZlqo4j/AB7MtVlcDP8Arn4M/NHWa7xBToKpdtNlvjOSXI10229vvOS4G+vPwZ+aNj8om7hgbb97PKJjbrM+SY5edR78DPkmOXnVs9K4xwNUyY43JbRbPpBWJbSfs3XrNVxvoFFeP8541arkpJXRitlJPope/fzOf4d07JztWxvBrny12RnOe3SKT37nccZ3Qp4dylJ9bOWEV7W5L/TPZYGjfia332nLA07sTW+3zFibBsls7gXShktjbJbECltwxMGyWcULahslg2JsQLFv+C8L0nVnfJbwx4833n0X7nYazpUdYxFjTusqhzKTcEt3t6upr+DMH0XSFdJbTyJOz4dl/v4nM8TaxkXazkRpyLoV1PwkoTaXTu+n27mi45btz+Xrq5GZlv5D+Xrq6zROG6tEvssqybrFZHlcZpbd+j6Gu49wPFwacyK/iplyyf8AjL/3b8zkKtWzqbYWLLyG4SUtnZJp7Pt3PpmRXVrOkyguteTV0fs3W6Z7Zjnp2Y7Mnujbjnp2Y7Mnu4jgb69/Bn5o7PV9bwtGVTzHNeLuo8sObttv5nG8EwnVxDOuaanCqcZL2NNJmw+Ub6GB/wArPKIu7WbOSYviVb8DZyDF86s63j3Sa4N1xyLJeqKr28zj9f4iyNeui5xVVFf0Kk99vtb9bNU2Js6Gjh69T+sT7bWvja9b2eyZLY2S2boTMmxMGyWKFLblsljbJZxAtpk2S2NslsQLF6LKyIpRjfckuyVjW36nlJtttvdsGSJiU/IKWVfCKjC+6KXZKxpL9SGyRA7paldZCbnGycZvvJSab+Irb7bdvEtsnt25pN7fmQxMQxpkyWxslsULDDZLYNiYoUsmyWNslsQLFuWyWwbJbOIFtQyWNktiBYhksbJbECmTEwYmIFMmJsGS2KFiGS2NslsQKWTZLG2SxAphsljZLECw24bJbGyTihbUMkbJYgUsNkgxMQLEmJgxNiBTJktjZLECwybEwbJYoUsNktjZLECmTEwbExApv//Z 128w, data:image/jpeg;base64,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 256w" sizes="64px" width="128" height="128" alt="" loading="lazy">
+</picture>
+
+        <h3 class="instructor__name">Anna Petrenko</h3>
+        <p class="instructor__meta">Senior front-end engineer · 12 courses · 18,400 students</p>
+        <p class="instructor__bio">Anna has built design systems and web products for ten years and mentors junior developers at CodePath.</p>
+      </section>
+
+      <section class="course__section reviews" aria-labelledby="reviews-title">
+        <h2 class="course__heading" id="reviews-title" data-i18n="details.reviews.title">Student reviews</h2>
+        <ul class="reviews__list">
+          
+          <li class="reviews__item">
+            <article class="review">
+              <h3 class="review__author">Daria K.</h3>
+              <p class="review__rating">5.0 rating</p>
+              <p class="review__text">Clear explanations and great projects. I finished my first responsive site in a week.</p>
+              <p class="review__date"><time datetime="2026-01-18">Jan 18, 2026</time></p>
+            </article>
+          </li>
+          
+          <li class="reviews__item">
+            <article class="review">
+              <h3 class="review__author">Andrii M.</h3>
+              <p class="review__rating">5.0 rating</p>
+              <p class="review__text">The Grid module alone was worth it. Feedback from the instructor was fast and useful.</p>
+              <p class="review__date"><time datetime="2026-01-05">Jan 5, 2026</time></p>
+            </article>
+          </li>
+          
+        </ul>
+      </section>
+    </article>
+
+    <aside class="enroll" aria-labelledby="enroll-title">
+      <h2 class="enroll__title" id="enroll-title" data-i18n="enroll.title">Enroll in this course</h2>
+      <p class="enroll__price"><data value="49">$49</data></p>
+      <p class="enroll__note" data-i18n="enroll.note">One-time payment · lifetime access</p>
+      <a class="button button--primary" href="form.html" data-i18n="enroll.button">Enroll now</a>
+      <button class="button button--secondary" type="button" aria-pressed="false" data-i18n="enroll.favorite">Add to favorites</button>
+      <dl class="facts">
+        <div class="facts__row"><dt class="facts__term" data-i18n="facts.duration">Duration</dt><dd class="facts__value">12 h</dd></div>
+        <div class="facts__row"><dt class="facts__term" data-i18n="facts.lessons">Lessons</dt><dd class="facts__value">36</dd></div>
+        <div class="facts__row"><dt class="facts__term" data-i18n="facts.level">Level</dt><dd class="facts__value">Beginner</dd></div>
+        <div class="facts__row"><dt class="facts__term" data-i18n="facts.language">Language</dt><dd class="facts__value">English</dd></div>
+        <div class="facts__row"><dt class="facts__term" data-i18n="facts.certificate">Certificate</dt><dd class="facts__value" data-i18n="facts.certificateValue">Included</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand">
+    <p class="footer__logo">CodePath</p>
+    <p class="footer__text" data-i18n="footer.about">Practical online courses for future web, data and cloud engineers.</p>
+  </div>
+  <nav class="footer__nav" aria-label="Footer" data-i18n-aria-label="footer.navLabel">
+    <div class="footer__col">
+      <p class="footer__title" data-i18n="footer.catalog">Catalog</p>
+      <ul class="footer__list">
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=web-development">Web development</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=data-ai">Data &amp; AI</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=cloud-devops">Cloud &amp; DevOps</a></li>
+        
+        <li class="footer__item"><a class="footer__link" href="list.html?category=cybersecurity">Cybersecurity</a></li>
+        
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="footer__title" data-i18n="footer.explore">Explore</p>
+      <ul class="footer__list">
+        <li class="footer__item"><a class="footer__link" href="index.html" data-i18n="nav.home">Home</a></li>
+        <li class="footer__item"><a class="footer__link" href="list.html" data-i18n="footer.allCourses">All courses</a></li>
+        <li class="footer__item"><a class="footer__link" href="details.html" data-i18n="footer.courseDetails">Course details</a></li>
+        <li class="footer__item"><a class="footer__link" href="form.html" data-i18n="nav.enroll">Enroll</a></li>
+      </ul>
+    </div>
+  </nav>
+  <address class="footer__contact">
+    <p class="footer__text"><span data-i18n="footer.contact">Questions? Write to us:</span> <a class="footer__link" href="mailto:hello@codepath.example">hello@codepath.example</a></p>
+  </address>
+  <p class="footer__copy"><small data-i18n="footer.copy">© 2026 CodePath. Educational project, no real payments.</small></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<%
+const navLinks = [
+  { id: 'home', href: 'index.html', key: 'nav.home' },
+  { id: 'list', href: 'list.html', key: 'nav.courses' },
+  { id: 'form', href: 'form.html', key: 'nav.enroll' }
+];
+function current(id) {
+  if (active === id) return ' aria-current="page"';
+  if (active === 'details' && id === 'list') return ' aria-current="true"';
+  return '';
+}
+%>
+<a class="skip-link" href="#main" <%- i18n('common.skipToContent') %>><%= t('common.skipToContent') %></a>
+<header class="header">
+  <a class="header__logo" href="index.html">CodePath</a>
+  <nav class="nav" id="main-nav" <%- attr('aria-label', 'nav.label') %>>
+    <ul class="nav__list">
+      <% navLinks.forEach(function (link) { %>
+      <li class="nav__item"><a class="nav__link" href="<%= link.href %>"<%- current(link.id) %> <%- i18n(link.key) %>><%= t(link.key) %></a></li>
+      <% }); %>
+    </ul>
+  </nav>
+  <button class="header__burger" type="button" <%- attr('aria-label', 'nav.openMenu') %> aria-expanded="false" aria-controls="main-nav">
+    <span aria-hidden="true">&#9776;</span>
+  </button>
+</header>

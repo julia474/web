@@ -1,0 +1,14 @@
+<%
+const category = catalog.categories.find(function (c) { return c.id === course.category; });
+const url = 'details.html?id=' + course.id;
+%>
+<article class="card">
+  <%- include('picture', { base: course.image, widths: [640, 960, 1280], ratio: 9 / 16, block: 'card', sizes: sizes, loading: 'lazy', alt: '' }) %>
+  <div class="card__body">
+    <p class="card__category"><%= category.name %></p>
+    <h3 class="card__title"><a class="card__link" href="<%= url %>"><%= course.title %></a></h3>
+    <p class="card__meta"><%= course.instructor %> · <%= course.hours %> h · <%= course.level %></p>
+    <p class="card__rating"><%= course.rating.toFixed(1) %> <%= t('card.rating') %> · <%= course.reviews.toLocaleString('en-US') %> <%= t('card.reviews') %></p>
+    <a class="button button--primary" href="<%= url %>" <%- i18n('card.viewCourse') %>><%= t('card.viewCourse') %></a>
+  </div>
+</article>

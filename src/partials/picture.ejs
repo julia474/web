@@ -1,0 +1,11 @@
+<%
+const srcset = function (ext) {
+  return widths.map(function (w) { return 'assets/img/' + base + '-' + w + '.' + ext + ' ' + w + 'w'; }).join(', ');
+};
+const firstWidth = widths[0];
+const firstHeight = Math.round(firstWidth * ratio);
+%>
+<picture class="<%= block %>__media">
+  <source type="image/webp" srcset="<%= srcset('webp') %>" sizes="<%= sizes %>">
+  <img class="<%= block %>__img" src="assets/img/<%= base %>-<%= firstWidth %>.jpg" srcset="<%= srcset('jpg') %>" sizes="<%= sizes %>" width="<%= firstWidth %>" height="<%= firstHeight %>" alt="<%= alt %>" loading="<%= loading %>">
+</picture>

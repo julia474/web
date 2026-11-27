@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<%
+const course = catalog.courses[0];
+const details = catalog.courseDetails[course.id];
+%><html lang="en">
+<head>
+<%- include('partials/head', { title: t('form.meta.title'), description: t('form.meta.description') }) %>
+</head>
+<body>
+<%- include('partials/header', { active: 'form' }) %>
+
+<main id="main">
+  <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: t('nav.enroll') }) %>
+  <h1 class="page__title" <%- i18n('form.title') %>><%= t('form.title') %></h1>
+  <p class="page__lead" <%- i18n('form.lead') %>><%= t('form.lead') %></p>
+
+  <div class="enroll-layout">
+    <form class="apply" action="/enrollments" method="post" novalidate>
+      <input type="hidden" name="courseId" value="<%= course.id %>">
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" <%- i18n('form.details') %>><%= t('form.details') %></legend>
+
+        <div class="field">
+          <label class="field__label" for="name" <%- i18n('form.name') %>><%= t('form.name') %></label>
+          <input class="field__input" id="name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="name" <%- attr('placeholder', 'form.namePlaceholder') %> aria-describedby="name-error">
+          <p class="field__error" id="name-error" hidden <%- i18n('form.nameError') %>><%= t('form.nameError') %></p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="email" <%- i18n('form.email') %>><%= t('form.email') %></label>
+          <input class="field__input" id="email" name="email" type="email" required autocomplete="email" <%- attr('placeholder', 'form.emailPlaceholder') %> aria-describedby="email-hint email-error">
+          <p class="field__hint" id="email-hint" <%- i18n('form.emailHint') %>><%= t('form.emailHint') %></p>
+          <p class="field__error" id="email-error" hidden <%- i18n('form.emailError') %>><%= t('form.emailError') %></p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="phone" <%- i18n('form.phone') %>><%= t('form.phone') %></label>
+          <input class="field__input" id="phone" name="phone" type="tel" autocomplete="tel" <%- attr('placeholder', 'form.phonePlaceholder') %>>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="level" <%- i18n('form.level') %>><%= t('form.level') %></label>
+          <select class="field__input" id="level" name="level" required aria-describedby="level-error">
+            <option value="" <%- i18n('form.levelPlaceholder') %>><%= t('form.levelPlaceholder') %></option>
+            <% ['beginner', 'intermediate', 'advanced'].forEach(function (level) { %>
+            <option value="<%= level %>" <%- i18n('level.' + level) %>><%= t('level.' + level) %></option>
+            <% }); %>
+          </select>
+          <p class="field__error" id="level-error" hidden <%- i18n('form.levelError') %>><%= t('form.levelError') %></p>
+        </div>
+      </fieldset>
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" <%- i18n('form.goalsLegend') %>><%= t('form.goalsLegend') %></legend>
+        <div class="field">
+          <label class="field__label" for="goals" <%- i18n('form.goals') %>><%= t('form.goals') %></label>
+          <textarea class="field__input" id="goals" name="goals" rows="4" maxlength="500" <%- attr('placeholder', 'form.goalsPlaceholder') %>></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="apply__group">
+        <legend class="apply__legend" <%- i18n('form.agreements') %>><%= t('form.agreements') %></legend>
+        <div class="field field--check">
+          <input class="field__check" id="terms" name="terms" type="checkbox" value="yes" required aria-describedby="terms-error">
+          <label class="field__check-label" for="terms" <%- i18n('form.terms') %>><%= t('form.terms') %></label>
+          <p class="field__error" id="terms-error" hidden <%- i18n('form.termsError') %>><%= t('form.termsError') %></p>
+        </div>
+        <div class="field field--check">
+          <input class="field__check" id="updates" name="updates" type="checkbox" value="yes">
+          <label class="field__check-label" for="updates" <%- i18n('form.updates') %>><%= t('form.updates') %></label>
+        </div>
+      </fieldset>
+
+      <div class="apply__actions">
+        <a class="button button--secondary" href="details.html" <%- i18n('form.cancel') %>><%= t('form.cancel') %></a>
+        <button class="button button--primary" type="submit" <%- i18n('form.submit') %>><%= t('form.submit') %></button>
+      </div>
+    </form>
+
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 class="summary__title" id="summary-title" <%- i18n('summary.title') %>><%= t('summary.title') %></h2>
+      <%- include('partials/picture', { base: course.image, widths: [640, 960, 1280], ratio: 9 / 16, block: 'summary', sizes: '(min-width: 1280px) 336px, (min-width: 768px) 30vw, 100vw', loading: 'lazy', alt: '' }) %>
+      <p class="summary__course"><%= course.title %></p>
+      <p class="summary__meta"><%= course.instructor %> · <%= course.hours %> h · <%= course.level %></p>
+      <dl class="summary__list">
+        <div class="summary__row"><dt <%- i18n('summary.price') %>><%= t('summary.price') %></dt><dd>$<%= details.price %></dd></div>
+        <div class="summary__row"><dt <%- i18n('summary.discount') %>><%= t('summary.discount') %></dt><dd>$0</dd></div>
+        <div class="summary__row summary__row--total"><dt <%- i18n('summary.total') %>><%= t('summary.total') %></dt><dd>$<%= details.price %></dd></div>
+      </dl>
+      <p class="summary__note" <%- i18n('summary.demo') %>><%= t('summary.demo') %></p>
+    </aside>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
+</body>
+</html>

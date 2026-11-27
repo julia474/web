@@ -1,0 +1,49 @@
+{
+  "categories": [
+    { "id": "web-development", "name": "Web development", "count": 42 },
+    { "id": "data-ai", "name": "Data & AI", "count": 28 },
+    { "id": "cloud-devops", "name": "Cloud & DevOps", "count": 19 },
+    { "id": "cybersecurity", "name": "Cybersecurity", "count": 15 }
+  ],
+  "courses": [
+    { "id": 1, "title": "Responsive Web Design with HTML & CSS", "category": "web-development", "instructor": "Anna Petrenko", "hours": 12, "level": "Beginner", "rating": 4.8, "reviews": 1240, "image": "course-1" },
+    { "id": 2, "title": "JavaScript Fundamentals for Beginners", "category": "web-development", "instructor": "Maksym Bondar", "hours": 20, "level": "Beginner", "rating": 4.7, "reviews": 2310, "image": "course-2" },
+    { "id": 3, "title": "Python for Data Analysis", "category": "data-ai", "instructor": "Oleh Kovalenko", "hours": 18, "level": "Intermediate", "rating": 4.9, "reviews": 980, "image": "course-3" },
+    { "id": 4, "title": "Machine Learning with scikit-learn", "category": "data-ai", "instructor": "Sofiia Hrytsenko", "hours": 24, "level": "Advanced", "rating": 4.6, "reviews": 640, "image": "course-4" },
+    { "id": 5, "title": "Docker and Kubernetes Essentials", "category": "cloud-devops", "instructor": "Iryna Melnyk", "hours": 15, "level": "Intermediate", "rating": 4.8, "reviews": 770, "image": "course-5" },
+    { "id": 6, "title": "Web Security Basics (OWASP Top 10)", "category": "cybersecurity", "instructor": "Taras Shevchuk", "hours": 10, "level": "Intermediate", "rating": 4.7, "reviews": 540, "image": "course-6" }
+  ],
+  "courseDetails": {
+    "1": {
+      "summary": "Build modern, accessible and responsive websites from scratch. Learn semantic HTML, Flexbox, Grid and mobile-first CSS by creating three real projects.",
+      "updated": "2026-02-10",
+      "updatedLabel": "Feb 10, 2026",
+      "price": 49,
+      "lessons": 36,
+      "language": "English",
+      "learn": [
+        "Structure pages with semantic HTML5 elements",
+        "Lay out pages with Flexbox and CSS Grid",
+        "Make interfaces responsive with mobile-first breakpoints",
+        "Check color contrast and keyboard accessibility"
+      ],
+      "modules": [
+        { "title": "HTML fundamentals", "lessons": 8, "duration": "2 h" },
+        { "title": "CSS layout: Flexbox and Grid", "lessons": 12, "duration": "4 h" },
+        { "title": "Responsive design", "lessons": 10, "duration": "3 h" },
+        { "title": "Final project", "lessons": 6, "duration": "3 h" }
+      ],
+      "instructor": {
+        "name": "Anna Petrenko",
+        "role": "Senior front-end engineer",
+        "courses": 12,
+        "students": "18,400",
+        "bio": "Anna has built design systems and web products for ten years and mentors junior developers at CodePath."
+      },
+      "reviews": [
+        { "author": "Daria K.", "rating": "5.0", "date": "2026-01-18", "dateLabel": "Jan 18, 2026", "text": "Clear explanations and great projects. I finished my first responsive site in a week." },
+        { "author": "Andrii M.", "rating": "5.0", "date": "2026-01-05", "dateLabel": "Jan 5, 2026", "text": "The Grid module alone was worth it. Feedback from the instructor was fast and useful." }
+      ]
+    }
+  }
+}

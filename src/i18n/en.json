@@ -1,0 +1,134 @@
+{
+  "common": { "skipToContent": "Skip to content" },
+  "nav": {
+    "label": "Main",
+    "home": "Home",
+    "courses": "Courses",
+    "enroll": "Enroll",
+    "openMenu": "Open menu"
+  },
+  "breadcrumb": { "label": "Breadcrumb" },
+  "footer": {
+    "about": "Practical online courses for future web, data and cloud engineers.",
+    "navLabel": "Footer",
+    "catalog": "Catalog",
+    "explore": "Explore",
+    "allCourses": "All courses",
+    "courseDetails": "Course details",
+    "contact": "Questions? Write to us:",
+    "copy": "© 2026 CodePath. Educational project, no real payments."
+  },
+  "card": { "rating": "rating", "reviews": "reviews", "viewCourse": "View course" },
+  "level": { "beginner": "Beginner", "intermediate": "Intermediate", "advanced": "Advanced" },
+  "home": {
+    "meta": {
+      "title": "CodePath | Online IT courses catalog",
+      "description": "Project-based online courses in web development, data, cloud and security."
+    },
+    "badge": "New: AI and Cloud learning tracks",
+    "title": "Learn IT skills that ship",
+    "text": "Project-based online courses in web development, data, cloud and security. Study at your own pace and build a portfolio employers can open.",
+    "browse": "Browse courses",
+    "how": "How it works",
+    "categories": { "title": "Popular categories", "courses": "courses", "explore": "Explore" },
+    "featured": { "title": "Featured courses", "all": "View all courses" },
+    "why": {
+      "title": "Why learn with CodePath",
+      "projects": { "title": "Project-based lessons", "text": "Every course ends with a portfolio project you can publish and share." },
+      "mentors": { "title": "Mentor feedback", "text": "Instructors review your work and answer questions within one working day." },
+      "certificates": { "title": "Certificates", "text": "Earn a verified certificate after you complete the final assessment." }
+    }
+  },
+  "list": {
+    "meta": {
+      "title": "All courses | CodePath",
+      "description": "Browse online IT courses by topic, level and duration."
+    },
+    "title": "All courses",
+    "lead": "Browse 24 online IT courses by topic, level and duration."
+  },
+  "filters": {
+    "title": "Filters",
+    "search": "Search",
+    "searchPlaceholder": "Search courses",
+    "category": "Category",
+    "level": "Level",
+    "apply": "Apply filters",
+    "reset": "Reset filters"
+  },
+  "results": { "title": "Results", "count": "Showing 1 to 6 of 24 courses" },
+  "sort": {
+    "label": "Sort by",
+    "popular": "Most popular",
+    "newest": "Newest",
+    "rating": "Highest rated",
+    "title": "Title A to Z",
+    "apply": "Sort"
+  },
+  "pagination": { "label": "Pagination", "previous": "Previous", "next": "Next" },
+  "details": {
+    "updated": "Last updated",
+    "learn": { "title": "What you will learn" },
+    "syllabus": {
+      "title": "Syllabus",
+      "map": "Course roadmap",
+      "caption": "Course modules, lessons and duration",
+      "module": "Module",
+      "lessons": "Lessons",
+      "duration": "Duration"
+    },
+    "instructor": { "title": "Instructor", "courses": "courses", "students": "students" },
+    "reviews": { "title": "Student reviews" }
+  },
+  "enroll": {
+    "title": "Enroll in this course",
+    "note": "One-time payment · lifetime access",
+    "button": "Enroll now",
+    "favorite": "Add to favorites"
+  },
+  "facts": {
+    "duration": "Duration",
+    "lessons": "Lessons",
+    "level": "Level",
+    "language": "Language",
+    "certificate": "Certificate",
+    "certificateValue": "Included"
+  },
+  "form": {
+    "meta": {
+      "title": "Enroll in a course | CodePath",
+      "description": "Reserve your seat in an online IT course. Demo form, no real payment is taken."
+    },
+    "title": "Enroll in a course",
+    "lead": "Complete the form to reserve your seat. This is a demo: no real payment is taken.",
+    "details": "Your details",
+    "name": "Full name",
+    "namePlaceholder": "Olena Shevchenko",
+    "nameError": "Enter your full name (2 to 60 characters).",
+    "email": "Email",
+    "emailPlaceholder": "name@example.com",
+    "emailHint": "We will send the confirmation here.",
+    "emailError": "Enter a valid email address.",
+    "phone": "Phone number (optional)",
+    "phonePlaceholder": "+380 00 000 0000",
+    "level": "Experience level",
+    "levelPlaceholder": "Select your level",
+    "levelError": "Select your experience level.",
+    "goalsLegend": "Your goals",
+    "goals": "What do you want to achieve?",
+    "goalsPlaceholder": "For example: get my first junior front-end job",
+    "agreements": "Agreements",
+    "terms": "I agree to the terms and the privacy policy",
+    "termsError": "You must accept the terms to continue.",
+    "updates": "Send me course updates by email",
+    "cancel": "Cancel",
+    "submit": "Confirm enrollment"
+  },
+  "summary": {
+    "title": "Order summary",
+    "price": "Course price",
+    "discount": "Discount",
+    "total": "Total",
+    "demo": "Demo only: no payment is processed."
+  }
+}

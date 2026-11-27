@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<%- include('partials/head', { title: t('list.meta.title'), description: t('list.meta.description') }) %>
+</head>
+<body>
+<%- include('partials/header', { active: 'list' }) %>
+
+<main id="main">
+  <%- include('partials/breadcrumb', { crumbs: [], currentText: t('nav.courses') }) %>
+  <h1 class="page__title" <%- i18n('list.title') %>><%= t('list.title') %></h1>
+  <p class="page__lead" <%- i18n('list.lead') %>><%= t('list.lead') %></p>
+
+  <div class="catalog">
+    <aside class="catalog__filters" aria-labelledby="filters-title">
+      <h2 class="filters__title" id="filters-title" <%- i18n('filters.title') %>><%= t('filters.title') %></h2>
+      <form class="filters" action="list.html" method="get">
+        <label class="filters__label" for="q" <%- i18n('filters.search') %>><%= t('filters.search') %></label>
+        <input class="filters__input" id="q" name="q" type="search" <%- attr('placeholder', 'filters.searchPlaceholder') %> autocomplete="off">
+
+        <fieldset class="filters__group">
+          <legend class="filters__legend" <%- i18n('filters.category') %>><%= t('filters.category') %></legend>
+          <% catalog.categories.forEach(function (category, index) { %>
+          <div class="filters__option">
+            <input class="filters__check" id="category-<%= category.id %>" name="category" type="checkbox" value="<%= category.id %>"<%- index === 0 ? ' checked' : '' %>>
+            <label class="filters__check-label" for="category-<%= category.id %>"><%= category.name %></label>
+          </div>
+          <% }); %>
+        </fieldset>
+
+        <fieldset class="filters__group">
+          <legend class="filters__legend" <%- i18n('filters.level') %>><%= t('filters.level') %></legend>
+          <% ['beginner', 'intermediate', 'advanced'].forEach(function (level, index) { %>
+          <div class="filters__option">
+            <input class="filters__check" id="level-<%= level %>" name="level" type="checkbox" value="<%= level %>"<%- index === 0 ? ' checked' : '' %>>
+            <label class="filters__check-label" for="level-<%= level %>" <%- i18n('level.' + level) %>><%= t('level.' + level) %></label>
+          </div>
+          <% }); %>
+        </fieldset>
+
+        <button class="button button--primary" type="submit" <%- i18n('filters.apply') %>><%= t('filters.apply') %></button>
+        <button class="button button--secondary" type="reset" <%- i18n('filters.reset') %>><%= t('filters.reset') %></button>
+      </form>
+    </aside>
+
+    <section class="catalog__results" aria-labelledby="results-title">
+      <h2 class="results__title" id="results-title" <%- i18n('results.title') %>><%= t('results.title') %></h2>
+      <div class="results__toolbar">
+        <p class="results__count" id="results-count" <%- i18n('results.count') %>><%= t('results.count') %></p>
+        <form class="sort" action="list.html" method="get">
+          <label class="sort__label" for="sort" <%- i18n('sort.label') %>><%= t('sort.label') %></label>
+          <select class="sort__select" id="sort" name="sort">
+            <% ['popular', 'newest', 'rating', 'title'].forEach(function (option) { %>
+            <option value="<%= option %>" <%- i18n('sort.' + option) %>><%= t('sort.' + option) %></option>
+            <% }); %>
+          </select>
+          <button class="button button--secondary" type="submit" <%- i18n('sort.apply') %>><%= t('sort.apply') %></button>
+        </form>
+      </div>
+
+      <ul class="card-list">
+        <% catalog.courses.forEach(function (course) { %>
+        <li class="card-list__item">
+          <%- include('partials/card', { course: course, sizes: '(min-width: 1280px) 282px, (min-width: 768px) 45vw, 100vw' }) %>
+        </li>
+        <% }); %>
+      </ul>
+
+      <nav class="pagination" <%- attr('aria-label', 'pagination.label') %>>
+        <ul class="pagination__list">
+          <li class="pagination__item"><button class="button button--ghost" type="button" disabled <%- i18n('pagination.previous') %>><%= t('pagination.previous') %></button></li>
+          <li class="pagination__item"><a class="pagination__link" href="list.html?page=1" aria-current="page" aria-label="Page 1">1</a></li>
+          <li class="pagination__item"><a class="pagination__link" href="list.html?page=2" aria-label="Page 2">2</a></li>
+          <li class="pagination__item"><a class="pagination__link" href="list.html?page=3" aria-label="Page 3">3</a></li>
+          <li class="pagination__item"><a class="button button--secondary" href="list.html?page=2" rel="next" <%- i18n('pagination.next') %>><%= t('pagination.next') %></a></li>
+        </ul>
+      </nav>
+    </section>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
+</body>
+</html>
