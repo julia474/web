@@ -9,6 +9,6 @@ const url = 'details.html?id=' + course.id;
     <h3 class="card__title"><a class="card__link" href="<%= url %>"><%= course.title %></a></h3>
     <p class="card__meta"><%= course.instructor %> · <%= course.hours %> h · <%= course.level %></p>
     <p class="card__rating"><%= course.rating.toFixed(1) %> <%= t('card.rating') %> · <%= course.reviews.toLocaleString('en-US') %> <%= t('card.reviews') %></p>
-    <a class="button button--primary" href="<%= url %>" <%- i18n('card.viewCourse') %>><%= t('card.viewCourse') %></a>
+    <a class="card__button button button--primary" href="<%= url %>" <%- i18n('card.viewCourse') %>><%= t('card.viewCourse') %></a>
   </div>
 </article>

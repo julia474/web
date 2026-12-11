@@ -1,0 +1,61 @@
+@use '../abstracts' as *;
+
+.skip-link {
+  background: $color-accent;
+  border-radius: 0 0 rem($radius-sm) rem($radius-sm);
+  color: $color-surface;
+  inset-block-start: 0;
+  inset-inline-start: space(2);
+  padding: space(2) space(4);
+  position: absolute;
+  transform: translateY(-100%);
+  z-index: 10;
+
+  &:focus {
+    transform: none;
+  }
+}
+
+.header {
+  @include container;
+  @include flex(row, space-between, center, space(2));
+
+  background: $color-surface;
+  border-bottom: rem($border-width) solid $color-border;
+  flex-wrap: wrap;
+  padding-block: space(2);
+
+  @include media-up(md) {
+    flex-wrap: nowrap;
+    gap: space(10);
+    justify-content: flex-start;
+    padding-block: space(3);
+  }
+
+  &__logo {
+    @extend %link-plain;
+    @include type(h3);
+    @include flex(row, flex-start, center, 0, true);
+
+    color: $color-accent;
+    min-height: rem($touch-target);
+    order: 1;
+  }
+
+  &__burger {
+    @include flex(row, center, center, 0, true);
+
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    font-size: rem(24);
+    height: rem($touch-target);
+    order: 2;
+    padding: 0;
+    width: rem($touch-target);
+
+    @include media-up(md) {
+      display: none;
+    }
+  }
+}

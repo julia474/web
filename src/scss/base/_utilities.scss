@@ -1,0 +1,23 @@
+@use '../abstracts' as *;
+
+@each $key, $value in $space {
+  .mt-#{$key} {
+    margin-top: rem($value) !important;
+  }
+
+  .mb-#{$key} {
+    margin-bottom: rem($value) !important;
+  }
+
+  .p-#{$key} {
+    padding: rem($value) !important;
+  }
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.visually-hidden {
+  @extend %visually-hidden;
+}

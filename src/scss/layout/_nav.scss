@@ -1,0 +1,46 @@
+@use '../abstracts' as *;
+
+.nav {
+  flex-basis: 100%;
+  order: 3;
+
+  @include media-up(md) {
+    flex-basis: auto;
+    order: 2;
+  }
+
+  // Added by the script on small screens; without JavaScript the menu stays open.
+  &--collapsed {
+    display: none;
+
+    @include media-up(md) {
+      display: block;
+    }
+  }
+
+  &__list {
+    @include flex(column, flex-start, stretch, 0);
+
+    @include media-up(md) {
+      flex-direction: row;
+      gap: space(8);
+    }
+  }
+
+  &__link {
+    @extend %link-plain;
+    @include flex(row, flex-start, center, 0, true);
+    @include transition(color);
+
+    min-height: rem($touch-target);
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    &[aria-current] {
+      color: $color-accent;
+      font-weight: weight(strong);
+    }
+  }
+}

@@ -6,6 +6,8 @@
   <title>Enroll in a course | CodePath</title>
   <meta name="description" content="Reserve your seat in an online IT course. Demo form, no real payment is taken.">
 
+  <script type="module" crossorigin src="./assets/main-EAhV1NVS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-KI-9Sg-o.css">
 </head>
 <body>
 
@@ -30,7 +32,8 @@
 
 
 <main id="main">
-  <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="breadcrumb.label">
+  <div class="page-header">
+    <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="breadcrumb.label">
   <ol class="breadcrumb__list">
     <li class="breadcrumb__item"><a class="breadcrumb__link" href="index.html" data-i18n="nav.home">Home</a></li>
     
@@ -40,14 +43,15 @@
   </ol>
 </nav>
 
-  <h1 class="page__title" data-i18n="form.title">Enroll in a course</h1>
-  <p class="page__lead" data-i18n="form.lead">Complete the form to reserve your seat. This is a demo: no real payment is taken.</p>
+    <h1 class="page__title" data-i18n="form.title">Enroll in a course</h1>
+    <p class="page__lead" data-i18n="form.lead">Complete the form to reserve your seat. This is a demo: no real payment is taken.</p>
+  </div>
 
   <div class="enroll-layout">
     <form class="apply" action="/enrollments" method="post" novalidate>
       <input type="hidden" name="courseId" value="1">
 
-      <fieldset class="apply__group">
+      <fieldset class="apply__group apply__group--columns">
         <legend class="apply__legend" data-i18n="form.details">Your details</legend>
 
         <div class="field">
@@ -97,7 +101,7 @@
         <div class="field field--check">
           <input class="field__check" id="terms" name="terms" type="checkbox" value="yes" required aria-describedby="terms-error">
           <label class="field__check-label" for="terms" data-i18n="form.terms">I agree to the terms and the privacy policy</label>
-          <p class="field__error" id="terms-error" hidden data-i18n="form.termsError">You must accept the terms to continue.</p>
+          <p class="field__error field__error--check" id="terms-error" hidden data-i18n="form.termsError">You must accept the terms to continue.</p>
         </div>
         <div class="field field--check">
           <input class="field__check" id="updates" name="updates" type="checkbox" value="yes">

@@ -1,0 +1,21 @@
+@use '../abstracts' as *;
+
+// Default (light) theme. Custom properties mirror the SCSS tokens so that
+// scripts and future themes can read them at runtime.
+:root {
+  --color-surface: #{$color-surface};
+  --color-surface-alt: #{$color-surface-alt};
+  --color-text: #{$color-text};
+  --color-text-muted: #{$color-text-muted};
+  --color-accent: #{$color-accent};
+  --color-border: #{$color-border};
+  --color-error: #{$color-error};
+
+  accent-color: $color-accent;
+  color-scheme: light;
+}
+
+::selection {
+  background: tint($color-accent, 80%);
+  color: $color-text;
+}

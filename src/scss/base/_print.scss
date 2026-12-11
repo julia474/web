@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+
+@media print {
+  .header,
+  .footer,
+  .nav,
+  .filters,
+  .skip-link,
+  .pagination {
+    display: none;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+  }
+
+  .card,
+  .review {
+    break-inside: avoid;
+  }
+}

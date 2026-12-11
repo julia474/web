@@ -1,0 +1,30 @@
+@use '../abstracts' as *;
+
+.pagination {
+  &__list {
+    @include flex(row, center, center, space(2));
+
+    flex-wrap: wrap;
+  }
+
+  &__link {
+    @include flex(row, center, center, 0, true);
+    @include type(body);
+    @include transition(background-color, color);
+
+    border-radius: rem($radius-pill);
+    color: $color-accent;
+    min-height: rem($touch-target);
+    min-width: rem($touch-target);
+    text-decoration: none;
+
+    &:hover {
+      background: $color-surface-alt;
+    }
+
+    &[aria-current='page'] {
+      background: $color-accent;
+      color: $color-surface;
+    }
+  }
+}

@@ -7,9 +7,11 @@
 <%- include('partials/header', { active: 'list' }) %>
 
 <main id="main">
-  <%- include('partials/breadcrumb', { crumbs: [], currentText: t('nav.courses') }) %>
-  <h1 class="page__title" <%- i18n('list.title') %>><%= t('list.title') %></h1>
-  <p class="page__lead" <%- i18n('list.lead') %>><%= t('list.lead') %></p>
+  <div class="page-header">
+    <%- include('partials/breadcrumb', { crumbs: [], currentText: t('nav.courses') }) %>
+    <h1 class="page__title" <%- i18n('list.title') %>><%= t('list.title') %></h1>
+    <p class="page__lead" <%- i18n('list.lead') %>><%= t('list.lead') %></p>
+  </div>
 
   <div class="catalog">
     <aside class="catalog__filters" aria-labelledby="filters-title">

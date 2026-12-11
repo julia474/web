@@ -1,0 +1,248 @@
+@use '../abstracts' as *;
+
+// The article is the grid: intro band, cover, content column and a sticky enroll card.
+.course {
+  @include container;
+  @include grid(1, 0);
+
+  padding-bottom: space(10);
+
+  @include media-up(lg) {
+    column-gap: space(6);
+    grid-template-columns: repeat($columns, minmax(0, 1fr));
+  }
+
+  > * {
+    margin-top: space(8);
+    min-width: 0;
+
+    @include media-up(lg) {
+      grid-column: 1 / span 8;
+    }
+  }
+
+  &__header {
+    @include flex(column, flex-start, flex-start, space(3));
+
+    background: $color-surface-alt;
+    box-shadow: 0 0 0 100vmax $color-surface-alt;
+    clip-path: inset(0 -100vmax);
+
+    // Full-bleed band behind the intro, whatever the container width is.
+    margin-top: 0;
+    padding-block: space(6);
+
+    @include media-up(md) {
+      padding-block: space(10);
+    }
+
+    @include media-up(lg) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__category {
+    @include type(caption);
+
+    background: $color-surface;
+    border-radius: rem($radius-xs);
+    color: $color-accent;
+    padding: space(1) space(2);
+  }
+
+  &__summary {
+    color: $color-text-muted;
+    max-width: $measure;
+  }
+
+  &__rating,
+  &__updated {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+
+  &__media {
+    display: block;
+  }
+
+  &__img {
+    aspect-ratio: $ratio-card;
+    border-radius: rem($radius-md);
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &__section {
+    @include flex(column, flex-start, stretch, space(4));
+  }
+
+  &__list {
+    @include flex(column, flex-start, stretch, space(3));
+
+    list-style: disc;
+    padding-inline-start: space(5);
+  }
+
+  &__list-item::marker {
+    color: $color-accent;
+  }
+}
+
+.enroll {
+  @include flex(column, flex-start, stretch, space(4));
+
+  background: $color-surface;
+  border: rem($border-width) solid $color-border;
+  border-radius: rem($radius-md);
+  padding: space(4);
+
+  @include media-up(md) {
+    padding: space(6);
+  }
+
+  @include media-up(lg) {
+    align-self: start;
+    grid-column: 9 / span 4;
+    grid-row: 2 / span 12;
+    position: sticky;
+    top: space(6);
+  }
+
+  &__title {
+    @extend %visually-hidden;
+  }
+
+  &__price {
+    @include type(h1);
+  }
+
+  &__note {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+}
+
+.facts {
+  @include flex(column, flex-start, stretch, 0);
+
+  border-top: rem($border-width) solid $color-border;
+  padding-top: space(2);
+
+  &__row {
+    @include flex(row, space-between, center, space(3));
+
+    min-height: rem($touch-target);
+  }
+
+  &__term {
+    color: $color-text-muted;
+  }
+}
+
+.syllabus {
+  &__figure {
+    @include flex(column, flex-start, stretch, space(2));
+  }
+
+  &__media {
+    display: block;
+  }
+
+  &__img {
+    border-radius: rem($radius-md);
+    width: 100%;
+  }
+
+  &__caption {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+
+  &__table {
+    width: 100%;
+
+    caption {
+      @include type(caption);
+
+      color: $color-text-muted;
+      padding-bottom: space(2);
+      text-align: start;
+    }
+
+    th,
+    td {
+      border-bottom: rem($border-width) solid $color-border;
+      padding: space(3) space(2);
+    }
+
+    thead th {
+      @include type(caption);
+
+      color: $color-text-muted;
+    }
+
+    tbody th {
+      font-weight: 400;
+    }
+  }
+}
+
+.instructor {
+  align-items: center;
+  display: grid;
+  gap: space(1) space(4);
+  grid-template-areas:
+    'heading heading'
+    'photo name'
+    'photo meta'
+    'bio bio';
+  grid-template-columns: auto 1fr;
+
+  .course__heading {
+    grid-area: heading;
+    margin-bottom: space(3);
+  }
+
+  &__media {
+    grid-area: photo;
+  }
+
+  &__img {
+    border-radius: 50%;
+    height: rem($avatar-size);
+    width: rem($avatar-size);
+  }
+
+  &__name {
+    align-self: end;
+    grid-area: name;
+  }
+
+  &__meta {
+    @include type(caption);
+
+    align-self: start;
+    color: $color-text-muted;
+    grid-area: meta;
+  }
+
+  &__bio {
+    color: $color-text-muted;
+    grid-area: bio;
+    margin-top: space(3);
+  }
+}
+
+.reviews {
+  &__list {
+    @include grid(1, space(4));
+
+    @include media-up(md) {
+      gap: space(6);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

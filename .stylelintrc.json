@@ -1,0 +1,30 @@
+{
+  "extends": ["stylelint-config-standard-scss"],
+  "plugins": ["stylelint-order"],
+  "rules": {
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      { "message": "Use BEM naming: block__element--modifier" }
+    ],
+    "selector-max-specificity": "0,2,1",
+    "selector-max-compound-selectors": 2,
+    "declaration-no-important": true,
+    "media-feature-range-notation": null,
+    "order/order": [
+      "custom-properties",
+      "dollar-variables",
+      { "type": "at-rule", "name": "extend" },
+      { "type": "at-rule", "name": "include", "hasBlock": false },
+      "declarations",
+      { "type": "at-rule", "name": "include", "hasBlock": true },
+      "rules"
+    ],
+    "order/properties-alphabetical-order": true
+  },
+  "overrides": [
+    {
+      "files": ["**/base/_utilities.scss", "**/base/_reset.scss"],
+      "rules": { "declaration-no-important": null }
+    }
+  ]
+}

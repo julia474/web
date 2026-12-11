@@ -1,0 +1,104 @@
+@use '../abstracts' as *;
+
+.catalog {
+  &__filters {
+    border: rem($border-width) solid $color-border;
+    border-radius: rem($radius-md);
+    padding: space(4);
+
+    @include media-up(md) {
+      padding: space(6);
+    }
+
+    @include media-up(lg) {
+      align-self: start;
+      grid-column: span 3;
+    }
+  }
+
+  &__results {
+    @include flex(column, flex-start, stretch, space(6));
+
+    min-width: 0;
+
+    @include media-up(lg) {
+      grid-column: span 9;
+    }
+  }
+}
+
+.filters {
+  @include flex(column, flex-start, stretch, space(4));
+
+  &__title {
+    margin-bottom: space(3);
+  }
+
+  &__label,
+  &__legend {
+    font-weight: weight(strong);
+  }
+
+  &__input {
+    @include form-control;
+  }
+
+  &__group {
+    @include flex(column, flex-start, stretch, 0);
+  }
+
+  &__option {
+    @include flex(row, flex-start, center, space(3));
+
+    min-height: rem($touch-target);
+  }
+
+  &__check {
+    height: rem($icon-size);
+    margin: 0;
+    width: rem($icon-size);
+  }
+
+  &__check-label {
+    @include flex(row, flex-start, center, 0);
+
+    flex: 1;
+    min-height: rem($touch-target);
+  }
+}
+
+.results {
+  &__title {
+    @extend %visually-hidden;
+  }
+
+  &__toolbar {
+    @include flex(row, space-between, center, space(4));
+
+    flex-wrap: wrap;
+  }
+
+  &__count {
+    color: $color-text-muted;
+  }
+}
+
+.sort {
+  @include flex(row, flex-start, center, space(3));
+
+  flex-wrap: wrap;
+
+  &__label {
+    font-weight: weight(strong);
+  }
+
+  &__select {
+    @include form-control;
+
+    width: auto;
+  }
+}
+
+.pagination {
+  padding-top: space(2);
+}

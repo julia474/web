@@ -11,6 +11,11 @@ export default defineConfig({
   // Relative base: assets and links keep working under /<repo-name>/ on GitHub Pages.
   base: './',
   plugins: [ViteEjsPlugin(templateData, { ejs: { views: [srcDir] } })],
+  css: {
+    preprocessorOptions: {
+      scss: { api: 'modern-compiler' }
+    }
+  },
   build: {
     // GitHub Pages can serve the /docs folder of the main branch.
     outDir: resolve(srcDir, '../docs'),

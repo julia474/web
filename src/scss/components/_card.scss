@@ -1,0 +1,68 @@
+@use '../abstracts' as *;
+
+.card {
+  @include flex(column);
+  @include transition(transform);
+
+  background: $color-surface;
+  border: rem($border-width) solid $color-border;
+  border-radius: rem($radius-md);
+  height: 100%;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(#{rem(-4)});
+  }
+
+  &__media {
+    display: block;
+  }
+
+  &__img {
+    aspect-ratio: $ratio-card;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &__body {
+    @include flex(column, flex-start, stretch, space(3));
+
+    flex: 1;
+    padding: space(4);
+  }
+
+  &__category {
+    @include type(caption);
+
+    align-self: flex-start;
+    background: $color-surface-alt;
+    border-radius: rem($radius-xs);
+    color: $color-accent;
+    padding: space(1) space(2);
+  }
+
+  &__title {
+    @include type(h3);
+  }
+
+  &__link {
+    color: $color-text;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  &__meta,
+  &__rating {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+
+  // Pushes the button to the bottom so cards in a row end on one line.
+  &__button {
+    margin-top: auto;
+  }
+}

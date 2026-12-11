@@ -1,0 +1,55 @@
+@use 'sass:math';
+
+// Design tokens exported from the Figma file (page "01 Tokens").
+
+// Colors
+$color-surface: #fff;
+$color-surface-alt: #fdf2f8;
+$color-text: #2d1b3d;
+$color-text-muted: #5f4b73;
+$color-accent: #a21caf;
+$color-accent-hover: #86198f;
+$color-border: #f0d5e5;
+$color-error: #b42318;
+
+// Typography (Figma text styles: text/h1 ... text/caption, text/m-* on mobile)
+$font-body: 'Inter Variable', 'Inter', system-ui, sans-serif;
+$font-heading: $font-body;
+$base-font-size: 16px;
+$font-size-mobile: (h1: 30px, h2: 24px, h3: 20px, body: 16px, caption: 13px);
+$font-size-desktop: (h1: 40px, h2: 30px, h3: 22px, body: 16px, caption: 13px);
+$font-weight: (h1: 700, h2: 600, h3: 600, body: 400, caption: 400, strong: 600);
+$line-height: (heading: 1.2, body: 1.5);
+$measure: 62ch;
+
+// Layout (Figma Layout Grid styles)
+$breakpoints: (sm: 360px, md: 768px, lg: 1280px);
+$container-max: 1200px;
+$gutter-sm: 16px;
+$gutter-md: 24px;
+$gutter-lg: 40px;
+$columns: 12;
+$sidebar-width: 282px;
+
+// Spacing scale (Figma: 4 / 8 / 12 / 16 / 24 / 40, plus 20, 32, 48 and 64 for sections)
+$space: (0: 0, 1: 4px, 2: 8px, 3: 12px, 4: 16px, 5: 20px, 6: 24px, 8: 32px, 10: 40px, 12: 48px, 16: 64px);
+
+// Shape
+$radius-xs: 4px;
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-pill: 24px;
+$border-width: 1px;
+$border-width-strong: 2px;
+$touch-target: 44px;
+$avatar-size: 64px;
+$icon-size: 20px;
+
+// Aspect ratios of the images prepared in lab 2
+$ratio-card: math.div(16, 9);
+$ratio-hero-narrow: math.div(16, 10);
+$ratio-hero-wide: 2;
+
+// Motion
+$duration: (fast: 120ms, base: 200ms, slow: 320ms);
+$easing: cubic-bezier(0.2, 0, 0, 1);

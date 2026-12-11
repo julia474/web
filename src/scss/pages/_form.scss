@@ -1,0 +1,110 @@
+@use '../abstracts' as *;
+
+.enroll-layout {
+  align-items: start;
+}
+
+.apply {
+  @include flex(column, flex-start, stretch, space(6));
+
+  @include media-up(md) {
+    border: rem($border-width) solid $color-border;
+    border-radius: rem($radius-md);
+    padding: space(8);
+  }
+
+  @include media-up(lg) {
+    grid-column: span 8;
+  }
+
+  &__group {
+    @include grid(1, space(4));
+
+    &--columns {
+      @include media-up(md) {
+        column-gap: space(6);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  }
+
+  &__legend {
+    @include type(h3);
+
+    grid-column: 1 / -1;
+    margin-bottom: space(4);
+  }
+
+  &__actions {
+    @include flex(column-reverse, flex-start, stretch, space(3));
+
+    @include media-up(md) {
+      flex-direction: row;
+    }
+  }
+}
+
+.summary {
+  @include flex(column, flex-start, stretch, space(4));
+
+  border: rem($border-width) solid $color-border;
+  border-radius: rem($radius-md);
+
+  // Order summary first on narrow screens, as in the mobile mockup.
+  order: -1;
+  padding: space(4);
+
+  @include media-up(md) {
+    padding: space(6);
+  }
+
+  @include media-up(lg) {
+    grid-column: span 4;
+    order: 0;
+  }
+
+  &__title {
+    @include type(h3);
+  }
+
+  &__img {
+    aspect-ratio: $ratio-card;
+    border-radius: rem($radius-sm);
+    object-fit: cover;
+    width: 100%;
+  }
+
+  &__course {
+    @include type(h3);
+  }
+
+  &__meta,
+  &__note {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+
+  &__list {
+    @include flex(column, flex-start, stretch, space(3));
+
+    border-block: rem($border-width) solid $color-border;
+    padding-block: space(3);
+  }
+
+  &__row {
+    @include flex(row, space-between, center, space(3));
+
+    &--total {
+      @include type(h3);
+    }
+  }
+
+  &__row dt {
+    color: $color-text-muted;
+  }
+
+  &__row--total dt {
+    color: $color-text;
+  }
+}

@@ -1,10 +1,3 @@
-/**
- * Dependency-free renderer: turns src/*.html (EJS) into static pages in docs/.
- * Same output as `npm run build`, but without Vite. Useful for a quick preview
- * and as a fallback if the build tooling is not installed.
- *
- *   node scripts/render-preview.mjs
- */
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';

@@ -31,11 +31,9 @@ const courseJsonLd = {
 <%- include('partials/header', { active: 'details' }) %>
 
 <main id="main">
-  <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: course.title }) %>
-
-  <div class="course-layout">
-    <article class="course">
-      <header class="course__header">
+  <article class="course">
+    <header class="course__header">
+      <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: course.title }) %>
         <p class="course__category"><%= category.name %></p>
         <h1 class="course__title"><%= course.title %></h1>
         <p class="course__summary"><%= details.summary %></p>
@@ -44,6 +42,21 @@ const courseJsonLd = {
       </header>
 
       <%- include('partials/picture', { base: course.image, widths: [640, 960, 1280], ratio: 9 / 16, block: 'course', sizes: '(min-width: 1280px) 792px, (min-width: 768px) 65vw, 100vw', loading: 'eager', alt: '' }) %>
+
+      <aside class="enroll" aria-labelledby="enroll-title">
+        <h2 class="enroll__title" id="enroll-title" <%- i18n('enroll.title') %>><%= t('enroll.title') %></h2>
+        <p class="enroll__price"><data value="<%= details.price %>">$<%= details.price %></data></p>
+        <p class="enroll__note" <%- i18n('enroll.note') %>><%= t('enroll.note') %></p>
+        <a class="button button--primary" href="form.html" <%- i18n('enroll.button') %>><%= t('enroll.button') %></a>
+        <button class="button button--secondary" type="button" aria-pressed="false" <%- i18n('enroll.favorite') %>><%= t('enroll.favorite') %></button>
+        <dl class="facts">
+          <div class="facts__row"><dt class="facts__term" <%- i18n('facts.duration') %>><%= t('facts.duration') %></dt><dd class="facts__value"><%= course.hours %> h</dd></div>
+          <div class="facts__row"><dt class="facts__term" <%- i18n('facts.lessons') %>><%= t('facts.lessons') %></dt><dd class="facts__value"><%= details.lessons %></dd></div>
+          <div class="facts__row"><dt class="facts__term" <%- i18n('facts.level') %>><%= t('facts.level') %></dt><dd class="facts__value"><%= course.level %></dd></div>
+          <div class="facts__row"><dt class="facts__term" <%- i18n('facts.language') %>><%= t('facts.language') %></dt><dd class="facts__value"><%= details.language %></dd></div>
+          <div class="facts__row"><dt class="facts__term" <%- i18n('facts.certificate') %>><%= t('facts.certificate') %></dt><dd class="facts__value" <%- i18n('facts.certificateValue') %>><%= t('facts.certificateValue') %></dd></div>
+        </dl>
+      </aside>
 
       <section class="course__section" aria-labelledby="learn-title">
         <h2 class="course__heading" id="learn-title" <%- i18n('details.learn.title') %>><%= t('details.learn.title') %></h2>
@@ -104,23 +117,7 @@ const courseJsonLd = {
           <% }); %>
         </ul>
       </section>
-    </article>
-
-    <aside class="enroll" aria-labelledby="enroll-title">
-      <h2 class="enroll__title" id="enroll-title" <%- i18n('enroll.title') %>><%= t('enroll.title') %></h2>
-      <p class="enroll__price"><data value="<%= details.price %>">$<%= details.price %></data></p>
-      <p class="enroll__note" <%- i18n('enroll.note') %>><%= t('enroll.note') %></p>
-      <a class="button button--primary" href="form.html" <%- i18n('enroll.button') %>><%= t('enroll.button') %></a>
-      <button class="button button--secondary" type="button" aria-pressed="false" <%- i18n('enroll.favorite') %>><%= t('enroll.favorite') %></button>
-      <dl class="facts">
-        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.duration') %>><%= t('facts.duration') %></dt><dd class="facts__value"><%= course.hours %> h</dd></div>
-        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.lessons') %>><%= t('facts.lessons') %></dt><dd class="facts__value"><%= details.lessons %></dd></div>
-        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.level') %>><%= t('facts.level') %></dt><dd class="facts__value"><%= course.level %></dd></div>
-        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.language') %>><%= t('facts.language') %></dt><dd class="facts__value"><%= details.language %></dd></div>
-        <div class="facts__row"><dt class="facts__term" <%- i18n('facts.certificate') %>><%= t('facts.certificate') %></dt><dd class="facts__value" <%- i18n('facts.certificateValue') %>><%= t('facts.certificateValue') %></dd></div>
-      </dl>
-    </aside>
-  </div>
+  </article>
 </main>
 
 <%- include('partials/footer') %>

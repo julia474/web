@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+
+.breadcrumb {
+  @include type(caption);
+
+  &__list {
+    @include flex(row, flex-start, center, space(2));
+
+    flex-wrap: wrap;
+  }
+
+  &__item {
+    color: $color-text-muted;
+
+    &:where(:not(:first-child))::before {
+      content: '/';
+      margin-inline-end: space(2);
+    }
+  }
+
+  &__link {
+    color: $color-text-muted;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}

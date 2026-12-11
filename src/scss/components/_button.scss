@@ -1,0 +1,41 @@
+@use '../abstracts' as *;
+
+.button {
+  @include flex(row, center, center, space(2), true);
+  @include type(body);
+  @include transition(background-color, color);
+
+  border: 0;
+  border-radius: rem($radius-pill);
+  cursor: pointer;
+  min-height: rem($touch-target);
+  padding: space(3) space(5);
+  text-align: center;
+  text-decoration: none;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  &--primary {
+    @include button-variant($color-accent, $color-surface, $color-accent-hover, $color-border, $color-text-muted);
+  }
+
+  &--secondary {
+    @include button-variant($color-surface, $color-accent, $color-surface-alt, transparent, $color-text-muted);
+
+    box-shadow: inset 0 0 0 rem($border-width) currentcolor;
+
+    &:disabled {
+      box-shadow: inset 0 0 0 rem($border-width) $color-border;
+    }
+  }
+
+  &--ghost {
+    @include button-variant(transparent, $color-accent, $color-surface-alt, transparent, $color-text-muted);
+  }
+}

@@ -20,8 +20,8 @@
     <picture class="hero__media">
       <source media="(min-width: 768px)" type="image/webp" srcset="assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-1920.webp 1920w" sizes="(min-width: 1280px) 588px, 50vw" width="1280" height="640">
       <source media="(min-width: 768px)" srcset="assets/img/hero-wide-1280.jpg 1280w, assets/img/hero-wide-1920.jpg 1920w" sizes="(min-width: 1280px) 588px, 50vw" width="1280" height="640">
-      <source type="image/webp" srcset="assets/img/hero-narrow-360.webp 360w, assets/img/hero-narrow-720.webp 720w" sizes="100vw" width="360" height="480">
-      <img class="hero__img" src="assets/img/hero-narrow-360.jpg" srcset="assets/img/hero-narrow-360.jpg 360w, assets/img/hero-narrow-720.jpg 720w" sizes="100vw" width="360" height="480" alt="" loading="eager">
+      <source type="image/webp" srcset="assets/img/hero-narrow-360.webp 360w, assets/img/hero-narrow-720.webp 720w" sizes="100vw" width="360" height="225">
+      <img class="hero__img" src="assets/img/hero-narrow-360.jpg" srcset="assets/img/hero-narrow-360.jpg 360w, assets/img/hero-narrow-720.jpg 720w" sizes="100vw" width="360" height="225" alt="" loading="eager">
     </picture>
   </section>
 
@@ -29,10 +29,12 @@
     <h2 class="section__title" id="categories-title" <%- i18n('home.categories.title') %>><%= t('home.categories.title') %></h2>
     <ul class="category-list">
       <% catalog.categories.forEach(function (category) { %>
-      <li class="category-list__item category">
-        <h3 class="category__title"><%= category.name %></h3>
-        <p class="category__count"><%= category.count %> <%= t('home.categories.courses') %></p>
-        <a class="category__link" href="list.html?category=<%= category.id %>" <%- i18n('home.categories.explore') %>><%= t('home.categories.explore') %></a>
+      <li class="category-list__item">
+        <div class="category">
+          <h3 class="category__title"><%= category.name %></h3>
+          <p class="category__count"><%= category.count %> <%= t('home.categories.courses') %></p>
+          <a class="category__link" href="list.html?category=<%= category.id %>" <%- i18n('home.categories.explore') %>><%= t('home.categories.explore') %></a>
+        </div>
       </li>
       <% }); %>
     </ul>

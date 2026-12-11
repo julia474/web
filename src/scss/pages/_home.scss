@@ -1,0 +1,91 @@
+@use '../abstracts' as *;
+
+.hero {
+  @include container;
+  @include grid(1, space(6));
+
+  align-items: center;
+  background: $color-surface-alt;
+  padding-block: space(8);
+
+  @include media-up(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: space(16);
+  }
+
+  &__content {
+    @include flex(column, flex-start, flex-start, space(4));
+  }
+
+  &__badge {
+    @include type(caption);
+
+    background: $color-surface;
+    border-radius: rem($radius-xs);
+    color: $color-accent;
+    padding: space(1) space(2);
+  }
+
+  &__text {
+    color: $color-text-muted;
+  }
+
+  &__actions {
+    @include flex(row, flex-start, center, space(3));
+
+    flex-wrap: wrap;
+  }
+
+  &__media {
+    display: block;
+  }
+
+  &__img {
+    aspect-ratio: $ratio-hero-narrow;
+    border-radius: rem($radius-md);
+    object-fit: cover;
+    width: 100%;
+
+    @include media-up(md) {
+      aspect-ratio: $ratio-hero-wide;
+    }
+  }
+}
+
+.categories,
+.featured,
+.why {
+  @include container;
+  @include flex(column, flex-start, stretch, space(6));
+
+  padding-block: space(8);
+
+  @include media-up(md) {
+    padding-block: space(16);
+  }
+}
+
+.featured {
+  background: $color-surface-alt;
+
+  &__head {
+    @include flex(row, space-between, center, space(4));
+
+    flex-wrap: wrap;
+  }
+}
+
+.why {
+  &__list {
+    @include grid(1, space(6));
+
+    @include media-up(md) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__text {
+    color: $color-text-muted;
+    margin-top: space(2);
+  }
+}

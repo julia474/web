@@ -10,15 +10,17 @@ const details = catalog.courseDetails[course.id];
 <%- include('partials/header', { active: 'form' }) %>
 
 <main id="main">
-  <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: t('nav.enroll') }) %>
-  <h1 class="page__title" <%- i18n('form.title') %>><%= t('form.title') %></h1>
-  <p class="page__lead" <%- i18n('form.lead') %>><%= t('form.lead') %></p>
+  <div class="page-header">
+    <%- include('partials/breadcrumb', { crumbs: [{ href: 'list.html', text: t('nav.courses') }], currentText: t('nav.enroll') }) %>
+    <h1 class="page__title" <%- i18n('form.title') %>><%= t('form.title') %></h1>
+    <p class="page__lead" <%- i18n('form.lead') %>><%= t('form.lead') %></p>
+  </div>
 
   <div class="enroll-layout">
     <form class="apply" action="/enrollments" method="post" novalidate>
       <input type="hidden" name="courseId" value="<%= course.id %>">
 
-      <fieldset class="apply__group">
+      <fieldset class="apply__group apply__group--columns">
         <legend class="apply__legend" <%- i18n('form.details') %>><%= t('form.details') %></legend>
 
         <div class="field">
@@ -64,7 +66,7 @@ const details = catalog.courseDetails[course.id];
         <div class="field field--check">
           <input class="field__check" id="terms" name="terms" type="checkbox" value="yes" required aria-describedby="terms-error">
           <label class="field__check-label" for="terms" <%- i18n('form.terms') %>><%= t('form.terms') %></label>
-          <p class="field__error" id="terms-error" hidden <%- i18n('form.termsError') %>><%= t('form.termsError') %></p>
+          <p class="field__error field__error--check" id="terms-error" hidden <%- i18n('form.termsError') %>><%= t('form.termsError') %></p>
         </div>
         <div class="field field--check">
           <input class="field__check" id="updates" name="updates" type="checkbox" value="yes">

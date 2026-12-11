@@ -1,0 +1,48 @@
+@use '../abstracts' as *;
+
+.category {
+  align-items: center;
+  background: $color-surface;
+  border: rem($border-width) solid $color-border;
+  border-radius: rem($radius-md);
+  display: grid;
+  gap: space(1) space(3);
+  grid-template-areas:
+    'title link'
+    'count link';
+  grid-template-columns: 1fr auto;
+  height: 100%;
+  padding: space(3) space(4);
+
+  @include media-up(lg) {
+    align-items: start;
+    gap: space(2);
+    grid-template-areas:
+      'title'
+      'count'
+      'link';
+    grid-template-columns: 1fr;
+    padding: space(6);
+  }
+
+  &__title {
+    @include type(h3);
+
+    grid-area: title;
+  }
+
+  &__count {
+    @include type(caption);
+
+    color: $color-text-muted;
+    grid-area: count;
+  }
+
+  &__link {
+    align-items: center;
+    color: $color-accent;
+    display: inline-flex;
+    grid-area: link;
+    min-height: rem($touch-target);
+  }
+}

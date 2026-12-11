@@ -1,0 +1,68 @@
+@use '../abstracts' as *;
+
+// Full-bleed section with centered content (see the container mixin).
+.page-header {
+  @include container;
+
+  background: $color-surface-alt;
+  padding-block: space(6);
+
+  @include media-up(md) {
+    padding-block: space(10);
+  }
+}
+
+.page__title {
+  margin-top: space(2);
+}
+
+.page__lead {
+  color: $color-text-muted;
+  margin-top: space(2);
+  max-width: $measure;
+}
+
+// Bonus: flex grid built with the row and col mixins (1, 2 and 4 columns).
+.category-list {
+  @include row;
+
+  &__item {
+    @include col(12);
+
+    @include media-up(md) {
+      @include col(6);
+    }
+
+    @include media-up(lg) {
+      @include col(3);
+    }
+  }
+}
+
+// Course cards: 1 / 2 / 3 columns on the 360 / 768 / 1280 breakpoints.
+.card-list {
+  @include grid(1, space(4));
+
+  @include media-up(md) {
+    gap: space(5);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include media-up(lg) {
+    gap: space(6);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.catalog,
+.enroll-layout {
+  @include container;
+  @include grid(1, space(6));
+
+  padding-block: space(6);
+
+  @include media-up(lg) {
+    grid-template-columns: repeat($columns, minmax(0, 1fr));
+    padding-block: space(10);
+  }
+}

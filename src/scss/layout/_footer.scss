@@ -1,0 +1,59 @@
+@use '../abstracts' as *;
+
+.footer {
+  @include container;
+  @include grid(1, space(6));
+
+  background: $color-text;
+  color: $color-surface-alt;
+  padding-block: space(8);
+
+  @include media-up(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: space(12);
+  }
+
+  &__logo {
+    @include type(h3);
+
+    color: $color-surface;
+  }
+
+  &__brand {
+    @include flex(column, flex-start, stretch, space(3));
+  }
+
+  &__nav {
+    @include grid(2, space(6));
+  }
+
+  &__title {
+    color: $color-surface;
+    font-weight: weight(strong);
+    margin-bottom: space(2);
+  }
+
+  &__list {
+    @include flex(column, flex-start, stretch, 0);
+  }
+
+  &__link {
+    @include flex(row, flex-start, center, 0, true);
+    @include transition(color);
+
+    color: $color-surface-alt;
+    min-height: rem($touch-target);
+
+    &:hover {
+      color: $color-surface;
+    }
+  }
+
+  &__copy {
+    @include type(caption);
+
+    @include media-up(md) {
+      grid-column: 1 / -1;
+    }
+  }
+}

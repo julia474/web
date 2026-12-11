@@ -1,0 +1,58 @@
+@use '../abstracts' as *;
+
+.field {
+  @include flex(column, flex-start, stretch, space(2));
+
+  &__label {
+    @include type(caption);
+
+    font-weight: weight(strong);
+  }
+
+  &__input {
+    @include form-control;
+  }
+
+  &__hint {
+    @include type(caption);
+
+    color: $color-text-muted;
+  }
+
+  &__error {
+    @include type(caption);
+
+    color: $color-error;
+  }
+
+  // Checkbox row: control, label and (optional) error message.
+  &--check {
+    align-items: center;
+    display: grid;
+    gap: 0 space(3);
+    grid-template-columns: auto 1fr;
+    min-height: rem($touch-target);
+  }
+
+  &__check {
+    height: rem($icon-size);
+    margin: 0;
+    width: rem($icon-size);
+  }
+
+  &__check-label {
+    @include type(body);
+    @include flex(row, flex-start, center, 0);
+
+    min-height: rem($touch-target);
+  }
+
+  &__error--check {
+    grid-column: 2;
+  }
+}
+
+textarea.field__input {
+  min-height: rem(120);
+  resize: vertical;
+}

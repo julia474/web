@@ -1,0 +1,57 @@
+@use '../abstracts' as *;
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+}
+
+body {
+  @include type(body);
+
+  background: $color-surface;
+  color: $color-text;
+  font-family: $font-body;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $font-heading;
+  margin: 0;
+}
+
+h1 {
+  @include type(h1);
+}
+
+h2 {
+  @include type(h2);
+}
+
+h3 {
+  @include type(h3);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: $color-accent;
+}
+
+small {
+  @include type(caption);
+}
+
+:focus-visible {
+  @include focus-ring;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  text-align: start;
+}

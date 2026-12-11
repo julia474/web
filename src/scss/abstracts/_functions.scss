@@ -1,0 +1,48 @@
+@use 'sass:math';
+@use 'sass:color';
+@use 'sass:map';
+@use 'variables' as v;
+
+@function strip-unit($number) {
+  @if math.is-unitless($number) {
+    @return $number;
+  }
+
+  @return math.div($number, 1px);
+}
+
+/// px (with or without unit) to rem. rem(44) and rem(44px) give the same result.
+@function rem($px) {
+  $value: strip-unit($px);
+
+  @return math.div($value, math.div(v.$base-font-size, 1px)) * 1rem;
+}
+
+/// Spacing token by key from the $space map, returned in rem.
+@function space($key) {
+  @if not map.has-key(v.$space, $key) {
+    @error 'Unknown spacing key: #{$key}';
+  }
+
+  @return rem(map.get(v.$space, $key));
+}
+
+/// Lighter shade of a color: mixes it with white.
+@function tint($c, $amount) {
+  @return color.mix(white, $c, $amount);
+}
+
+/// Darker shade of a color: mixes it with black.
+@function shade($c, $amount) {
+  @return color.mix(black, $c, $amount);
+}
+
+/// Duration token by name.
+@function duration($name) {
+  @return map.get(v.$duration, $name);
+}
+
+/// Font weight by role name from $font-weight.
+@function weight($role) {
+  @return map.get(v.$font-weight, $role);
+}

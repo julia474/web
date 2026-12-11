@@ -1,0 +1,145 @@
+@use 'sass:map';
+@use 'sass:math';
+@use 'variables' as v;
+@use 'functions' as f;
+
+/// Mobile first media query: styles apply from the breakpoint and up.
+@mixin media-up($bp) {
+  $value: map.get(v.$breakpoints, $bp);
+
+  @if not $value {
+    @error 'Unknown breakpoint: #{$bp}';
+  }
+
+  @media (min-width: $value) {
+    @content;
+  }
+}
+
+/// Full-bleed block whose content is centered and limited to $max.
+/// Side padding grows with the breakpoint (16 / 24 / 40) as in the Figma grids.
+@mixin container($max: v.$container-max) {
+  padding-inline: max(v.$gutter-sm, calc((100% - #{$max}) / 2));
+
+  @include media-up(md) {
+    padding-inline: max(v.$gutter-md, calc((100% - #{$max}) / 2));
+  }
+
+  @include media-up(lg) {
+    padding-inline: max(v.$gutter-lg, calc((100% - #{$max}) / 2));
+  }
+}
+
+@mixin flex($dir: row, $justify: flex-start, $align: stretch, $gap: 0, $inline: false) {
+  @if $inline {
+    display: inline-flex;
+  } @else {
+    display: flex;
+  }
+
+  align-items: $align;
+  flex-direction: $dir;
+  gap: $gap;
+  justify-content: $justify;
+}
+
+@mixin grid($columns: 1, $gap: 0) {
+  display: grid;
+  gap: $gap;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+}
+
+@mixin text-style($size, $lh: 1.5, $weight: 400) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $lh;
+}
+
+@function line-height-for($role) {
+  @if $role == h1 or $role == h2 or $role == h3 {
+    @return map.get(v.$line-height, heading);
+  }
+
+  @return map.get(v.$line-height, body);
+}
+
+/// Typography role from the Figma text styles (h1, h2, h3, body, caption).
+/// Mobile size first, desktop size from the md breakpoint.
+@mixin type($role) {
+  $line: line-height-for($role);
+
+  @include text-style(f.rem(map.get(v.$font-size-mobile, $role)), $line, map.get(v.$font-weight, $role));
+
+  @include media-up(md) {
+    font-size: f.rem(map.get(v.$font-size-desktop, $role));
+  }
+}
+
+@mixin focus-ring($offset: 2px) {
+  outline: f.rem(v.$border-width-strong) solid v.$color-accent;
+  outline-offset: f.rem($offset);
+}
+
+@mixin transition($props...) {
+  transition-duration: f.duration(base);
+  transition-property: $props;
+  transition-timing-function: v.$easing;
+}
+
+/// Colors of one button variant: normal, hover and disabled state.
+@mixin button-variant($bg, $fg, $hover-bg, $disabled-bg, $disabled-fg) {
+  background: $bg;
+  color: $fg;
+
+  &:hover {
+    background: $hover-bg;
+  }
+
+  &:disabled {
+    background: $disabled-bg;
+    color: $disabled-fg;
+  }
+}
+
+/// Shared look of text inputs, selects and textareas.
+@mixin form-control {
+  @include type(body);
+  @include transition(border-color);
+
+  background: v.$color-surface;
+  border: f.rem(v.$border-width) solid v.$color-text-muted;
+  border-radius: f.rem(v.$radius-md);
+  color: v.$color-text;
+  min-height: f.rem(v.$touch-target);
+  padding: f.space(3) f.space(4);
+  width: 100%;
+
+  &::placeholder {
+    color: v.$color-text-muted;
+    opacity: 1;
+  }
+
+  &:focus-visible {
+    @include focus-ring(0);
+
+    border-color: v.$color-accent;
+  }
+
+  &[aria-invalid='true'] {
+    border-color: v.$color-error;
+  }
+}
+
+// Bonus: own flex grid (row, col) with gutters.
+@mixin row($gutter: v.$gutter-md) {
+  display: flex;
+  flex-wrap: wrap;
+  margin-inline: -#{math.div($gutter, 2)};
+  row-gap: $gutter;
+}
+
+@mixin col($span, $total: v.$columns, $gutter: v.$gutter-md) {
+  flex: 0 0 math.percentage(math.div($span, $total));
+  max-width: math.percentage(math.div($span, $total));
+  padding-inline: math.div($gutter, 2);
+}
