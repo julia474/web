@@ -1,0 +1,1504 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "slug": "web-development",
+      "name": "Web development"
+    },
+    {
+      "id": "2",
+      "slug": "data-ai",
+      "name": "Data & AI"
+    },
+    {
+      "id": "3",
+      "slug": "cloud-devops",
+      "name": "Cloud & DevOps"
+    },
+    {
+      "id": "4",
+      "slug": "cybersecurity",
+      "name": "Cybersecurity"
+    }
+  ],
+  "instructors": [
+    {
+      "id": "1",
+      "name": "Anna Petrenko",
+      "meta": "Senior front-end engineer · 12 courses · 18,400 students",
+      "bio": "Anna has built design systems and web products for ten years and mentors junior developers at CodePath."
+    },
+    {
+      "id": "2",
+      "name": "Maksym Bondar",
+      "meta": "JavaScript architect · 8 courses · 14,200 students",
+      "bio": "Maksym specializes in modern ESNext, browser APIs and performance optimization."
+    },
+    {
+      "id": "3",
+      "name": "Oleh Kovalenko",
+      "meta": "Lead Data Scientist · 6 courses · 11,000 students",
+      "bio": "Oleh builds ML pipelines and teaches practical Python data analysis."
+    },
+    {
+      "id": "4",
+      "name": "Sofiia Hrytsenko",
+      "meta": "ML Engineer · 5 courses · 9,100 students",
+      "bio": "Sofiia works on production predictive models and applied AI."
+    },
+    {
+      "id": "5",
+      "name": "Iryna Melnyk",
+      "meta": "Cloud Solutions Architect · 7 courses · 12,500 students",
+      "bio": "Iryna designs Kubernetes clusters and CI/CD pipelines."
+    },
+    {
+      "id": "6",
+      "name": "Taras Shevchuk",
+      "meta": "Security Researcher · 4 courses · 7,800 students",
+      "bio": "Taras audits web applications and teaches OWASP security practices."
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "Responsive Web Design with HTML & CSS",
+      "categoryId": 1,
+      "instructorId": 1,
+      "level": "beginner",
+      "hours": 12,
+      "lessons": 36,
+      "price": 49,
+      "rating": 4.8,
+      "reviewsCount": 1240,
+      "likes": 320,
+      "updated": "2026-02-10",
+      "image": "./assets/course-1-640-BlUmJX0d.jpg",
+      "summary": "Build modern, accessible and responsive websites from scratch using semantic HTML, Flexbox and CSS Grid.",
+      "learn": [
+        "Structure pages with semantic HTML5",
+        "Lay out pages with Flexbox and Grid",
+        "Build mobile-first responsive interfaces"
+      ],
+      "syllabus": [
+        {
+          "module": "1. HTML fundamentals",
+          "lessons": 8,
+          "duration": "2 h"
+        },
+        {
+          "module": "2. CSS layout",
+          "lessons": 12,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Responsive design",
+          "lessons": 16,
+          "duration": "6 h"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Fundamentals for Beginners",
+      "categoryId": 1,
+      "instructorId": 2,
+      "level": "beginner",
+      "hours": 20,
+      "lessons": 48,
+      "price": 59,
+      "rating": 4.7,
+      "reviewsCount": 2310,
+      "likes": 410,
+      "updated": "2026-02-09",
+      "image": "./assets/course-2-640-B00lIuYv.jpg",
+      "summary": "Master modern JavaScript from variables and DOM manipulation to async/await and Fetch API.",
+      "learn": [
+        "Work with ES6+ syntax and arrays",
+        "Manipulate the DOM and events",
+        "Fetch data asynchronously from REST APIs"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Core JS",
+          "lessons": 16,
+          "duration": "7 h"
+        },
+        {
+          "module": "2. DOM & Events",
+          "lessons": 16,
+          "duration": "6 h"
+        },
+        {
+          "module": "3. Async JS & Fetch",
+          "lessons": 16,
+          "duration": "7 h"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Python for Data Analysis",
+      "categoryId": 2,
+      "instructorId": 3,
+      "level": "intermediate",
+      "hours": 18,
+      "lessons": 42,
+      "price": 69,
+      "rating": 4.9,
+      "reviewsCount": 980,
+      "likes": 295,
+      "updated": "2026-02-08",
+      "image": "./assets/course-3-640-CmRk2whc.jpg",
+      "summary": "Clean, transform and visualize real-world datasets using Python, NumPy, pandas and Matplotlib.",
+      "learn": [
+        "Clean messy datasets with pandas",
+        "Perform exploratory data analysis",
+        "Build clear statistical charts"
+      ],
+      "syllabus": [
+        {
+          "module": "1. NumPy arrays",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. pandas DataFrames",
+          "lessons": 18,
+          "duration": "8 h"
+        },
+        {
+          "module": "3. Visualization",
+          "lessons": 12,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Machine Learning with scikit-learn",
+      "categoryId": 2,
+      "instructorId": 4,
+      "level": "advanced",
+      "hours": 24,
+      "lessons": 54,
+      "price": 89,
+      "rating": 4.6,
+      "reviewsCount": 640,
+      "likes": 210,
+      "updated": "2026-02-07",
+      "image": "./assets/course-4-640-B1QtHpjb.jpg",
+      "summary": "Train, evaluate and tune supervised and unsupervised machine learning models on practical datasets.",
+      "learn": [
+        "Prepare features with Pipelines",
+        "Train classification and regression models",
+        "Tune hyperparameters"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Feature engineering",
+          "lessons": 18,
+          "duration": "8 h"
+        },
+        {
+          "module": "2. Supervised models",
+          "lessons": 20,
+          "duration": "9 h"
+        },
+        {
+          "module": "3. Evaluation",
+          "lessons": 16,
+          "duration": "7 h"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Docker and Kubernetes Essentials",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "intermediate",
+      "hours": 15,
+      "lessons": 34,
+      "price": 79,
+      "rating": 4.8,
+      "reviewsCount": 770,
+      "likes": 265,
+      "updated": "2026-02-06",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Containerize web services with Docker and deploy resilient applications on Kubernetes clusters.",
+      "learn": [
+        "Write multi-stage Dockerfiles",
+        "Orchestrate apps with Docker Compose",
+        "Deploy Pods and Services in k8s"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Docker containers",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Docker Compose",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Kubernetes core",
+          "lessons": 12,
+          "duration": "6 h"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Web Security Basics (OWASP Top 10)",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "intermediate",
+      "hours": 10,
+      "lessons": 26,
+      "price": 65,
+      "rating": 4.7,
+      "reviewsCount": 540,
+      "likes": 190,
+      "updated": "2026-02-05",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Understand common web vulnerabilities like XSS, CSRF and SQL Injection and how to prevent them.",
+      "learn": [
+        "Prevent XSS and CSRF attacks",
+        "Secure authentication tokens",
+        "Configure CSP headers"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Injection & XSS",
+          "lessons": 9,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. Auth security",
+          "lessons": 9,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Security audit",
+          "lessons": 8,
+          "duration": "3 h"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Modern CSS Architecture with SCSS & BEM",
+      "categoryId": 1,
+      "instructorId": 1,
+      "level": "intermediate",
+      "hours": 14,
+      "lessons": 32,
+      "price": 55,
+      "rating": 4.8,
+      "reviewsCount": 810,
+      "likes": 240,
+      "updated": "2026-02-04",
+      "image": "./assets/course-1-640-BlUmJX0d.jpg",
+      "summary": "Organize scalable stylesheets using the 7-1 SCSS pattern, BEM naming, mixins and custom properties.",
+      "learn": [
+        "Structure CSS with 7-1 architecture",
+        "Write reusable SCSS mixins",
+        "Maintain predictable BEM components"
+      ],
+      "syllabus": [
+        {
+          "module": "1. BEM methodology",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. SCSS modules",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Design tokens",
+          "lessons": 10,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "TypeScript in Practice",
+      "categoryId": 1,
+      "instructorId": 2,
+      "level": "intermediate",
+      "hours": 16,
+      "lessons": 38,
+      "price": 69,
+      "rating": 4.9,
+      "reviewsCount": 1120,
+      "likes": 350,
+      "updated": "2026-02-03",
+      "image": "./assets/course-2-640-B00lIuYv.jpg",
+      "summary": "Add static type safety to large JavaScript codebases using interfaces, generics and utility types.",
+      "learn": [
+        "Model data with interfaces and unions",
+        "Write reusable generic functions",
+        "Type REST API responses safely"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Type system basics",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Generics",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "3. Strict TS apps",
+          "lessons": 12,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "React & State Management",
+      "categoryId": 1,
+      "instructorId": 1,
+      "level": "advanced",
+      "hours": 26,
+      "lessons": 60,
+      "price": 85,
+      "rating": 4.8,
+      "reviewsCount": 1540,
+      "likes": 435,
+      "updated": "2026-02-02",
+      "image": "./assets/course-1-640-BlUmJX0d.jpg",
+      "summary": "Build component-driven single-page applications with React hooks, context and client caching.",
+      "learn": [
+        "Compose reusable React components",
+        "Manage async server state",
+        "Optimize rendering performance"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Components & Hooks",
+          "lessons": 20,
+          "duration": "9 h"
+        },
+        {
+          "module": "2. Routing & Forms",
+          "lessons": 20,
+          "duration": "8 h"
+        },
+        {
+          "module": "3. Performance",
+          "lessons": 20,
+          "duration": "9 h"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Web Accessibility (WCAG 2.2)",
+      "categoryId": 1,
+      "instructorId": 1,
+      "level": "beginner",
+      "hours": 9,
+      "lessons": 24,
+      "price": 39,
+      "rating": 4.9,
+      "reviewsCount": 490,
+      "likes": 175,
+      "updated": "2026-02-01",
+      "image": "./assets/course-2-640-B00lIuYv.jpg",
+      "summary": "Make web interfaces usable for everyone with ARIA landmarks, keyboard navigation and screen readers.",
+      "learn": [
+        "Audit pages against WCAG 2.2",
+        "Use ARIA attributes properly",
+        "Test keyboard focus management"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Semantic foundations",
+          "lessons": 8,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. ARIA & Forms",
+          "lessons": 8,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. Screen reader testing",
+          "lessons": 8,
+          "duration": "3 h"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Node.js & REST API Design",
+      "categoryId": 1,
+      "instructorId": 2,
+      "level": "intermediate",
+      "hours": 19,
+      "lessons": 44,
+      "price": 75,
+      "rating": 4.7,
+      "reviewsCount": 920,
+      "likes": 280,
+      "updated": "2026-01-31",
+      "image": "./assets/course-1-640-BlUmJX0d.jpg",
+      "summary": "Design and build reliable RESTful APIs with Node.js, validation middleware and proper HTTP status codes.",
+      "learn": [
+        "Design clean REST endpoints",
+        "Handle pagination, filtering and errors",
+        "Secure APIs with rate limiting"
+      ],
+      "syllabus": [
+        {
+          "module": "1. HTTP & Routing",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "2. Validation & Auth",
+          "lessons": 15,
+          "duration": "7 h"
+        },
+        {
+          "module": "3. Testing APIs",
+          "lessons": 15,
+          "duration": "6 h"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Frontend Performance Optimization",
+      "categoryId": 1,
+      "instructorId": 2,
+      "level": "advanced",
+      "hours": 11,
+      "lessons": 28,
+      "price": 69,
+      "rating": 4.8,
+      "reviewsCount": 610,
+      "likes": 215,
+      "updated": "2026-01-30",
+      "image": "./assets/course-2-640-B00lIuYv.jpg",
+      "summary": "Improve Core Web Vitals, optimize responsive images, lazy-load assets and eliminate layout shifts.",
+      "learn": [
+        "Optimize LCP, INP and CLS metrics",
+        "Serve modern WebP/AVIF srcset images",
+        "Bundle and code-split efficiently"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Core Web Vitals",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Image & Font loading",
+          "lessons": 9,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. JS bundle tuning",
+          "lessons": 9,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "SQL & Relational Databases",
+      "categoryId": 2,
+      "instructorId": 3,
+      "level": "beginner",
+      "hours": 14,
+      "lessons": 34,
+      "price": 49,
+      "rating": 4.8,
+      "reviewsCount": 1430,
+      "likes": 360,
+      "updated": "2026-01-29",
+      "image": "./assets/course-3-640-CmRk2whc.jpg",
+      "summary": "Write expressive SQL queries, joins, window functions and design normalized relational schemas.",
+      "learn": [
+        "Write complex JOIN and GROUP BY queries",
+        "Use window functions for analytics",
+        "Optimize slow queries with indexes"
+      ],
+      "syllabus": [
+        {
+          "module": "1. SELECT & Joins",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Aggregations",
+          "lessons": 11,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Schema & Indexes",
+          "lessons": 11,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Deep Learning with PyTorch",
+      "categoryId": 2,
+      "instructorId": 4,
+      "level": "advanced",
+      "hours": 28,
+      "lessons": 62,
+      "price": 95,
+      "rating": 4.9,
+      "reviewsCount": 830,
+      "likes": 340,
+      "updated": "2026-01-28",
+      "image": "./assets/course-4-640-B1QtHpjb.jpg",
+      "summary": "Build neural networks from tensors to convolutional and transformer architectures in PyTorch.",
+      "learn": [
+        "Work with tensors and autograd",
+        "Train CNNs and sequence models",
+        "Monitor training runs and checkpoints"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Tensors & Autograd",
+          "lessons": 20,
+          "duration": "9 h"
+        },
+        {
+          "module": "2. Neural architectures",
+          "lessons": 22,
+          "duration": "10 h"
+        },
+        {
+          "module": "3. Model deployment",
+          "lessons": 20,
+          "duration": "9 h"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Data Visualization & Storytelling",
+      "categoryId": 2,
+      "instructorId": 3,
+      "level": "beginner",
+      "hours": 10,
+      "lessons": 25,
+      "price": 45,
+      "rating": 4.6,
+      "reviewsCount": 520,
+      "likes": 165,
+      "updated": "2026-01-27",
+      "image": "./assets/course-3-640-CmRk2whc.jpg",
+      "summary": "Turn raw numbers into clear dashboards and executive charts without visual clutter.",
+      "learn": [
+        "Choose the right chart type",
+        "Highlight key insights with color",
+        "Design interactive dashboards"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Visual perception",
+          "lessons": 8,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. Chart design",
+          "lessons": 9,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Dashboards",
+          "lessons": 8,
+          "duration": "3 h"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Natural Language Processing Basics",
+      "categoryId": 2,
+      "instructorId": 4,
+      "level": "intermediate",
+      "hours": 17,
+      "lessons": 38,
+      "price": 75,
+      "rating": 4.7,
+      "reviewsCount": 670,
+      "likes": 225,
+      "updated": "2026-01-26",
+      "image": "./assets/course-4-640-B1QtHpjb.jpg",
+      "summary": "Process text data, build embeddings, text classifiers and semantic search pipelines.",
+      "learn": [
+        "Tokenize and clean multilingual text",
+        "Use vector embeddings for search",
+        "Build sentiment and topic classifiers"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Text preprocessing",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Embeddings",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "3. Semantic search",
+          "lessons": 12,
+          "duration": "6 h"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Applied LLM Engineering & RAG",
+      "categoryId": 2,
+      "instructorId": 4,
+      "level": "advanced",
+      "hours": 21,
+      "lessons": 46,
+      "price": 99,
+      "rating": 4.9,
+      "reviewsCount": 910,
+      "likes": 395,
+      "updated": "2026-01-25",
+      "image": "./assets/course-3-640-CmRk2whc.jpg",
+      "summary": "Build retrieval-augmented generation pipelines, evaluate prompt reliability and ground model outputs.",
+      "learn": [
+        "Chunk and index domain documents",
+        "Build RAG retrieval pipelines",
+        "Evaluate answer accuracy"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Prompt & structured output",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "2. Vector retrieval",
+          "lessons": 16,
+          "duration": "8 h"
+        },
+        {
+          "module": "3. Evaluation",
+          "lessons": 16,
+          "duration": "7 h"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Statistics for Data Science",
+      "categoryId": 2,
+      "instructorId": 3,
+      "level": "beginner",
+      "hours": 13,
+      "lessons": 30,
+      "price": 49,
+      "rating": 4.7,
+      "reviewsCount": 740,
+      "likes": 205,
+      "updated": "2026-01-24",
+      "image": "./assets/course-4-640-B1QtHpjb.jpg",
+      "summary": "Understand probability distributions, hypothesis testing, A/B experiments and confidence intervals.",
+      "learn": [
+        "Design valid A/B tests",
+        "Interpret p-values and confidence intervals",
+        "Avoid common statistical pitfalls"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Distributions",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Hypothesis testing",
+          "lessons": 10,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. A/B testing",
+          "lessons": 10,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Linux Command Line & Shell Scripting",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "beginner",
+      "hours": 11,
+      "lessons": 28,
+      "price": 39,
+      "rating": 4.8,
+      "reviewsCount": 1320,
+      "likes": 310,
+      "updated": "2026-01-23",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Navigate Linux servers confidently, manage permissions, processes and automate tasks with Bash.",
+      "learn": [
+        "Master file permissions and processes",
+        "Write reliable Bash automation scripts",
+        "Inspect logs and network sockets"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Filesystem & Users",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Processes & Networking",
+          "lessons": 9,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. Bash scripting",
+          "lessons": 9,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "CI/CD Pipelines with GitHub Actions",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "intermediate",
+      "hours": 12,
+      "lessons": 29,
+      "price": 59,
+      "rating": 4.8,
+      "reviewsCount": 680,
+      "likes": 230,
+      "updated": "2026-01-22",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Automate linting, testing, Docker builds and zero-downtime deployments on every pull request.",
+      "learn": [
+        "Write reusable GitHub Actions workflows",
+        "Cache dependencies and run test matrices",
+        "Deploy automatically to cloud hosts"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Workflow syntax",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Testing & Linting CI",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Automated CD",
+          "lessons": 9,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Infrastructure as Code with Terraform",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "advanced",
+      "hours": 18,
+      "lessons": 40,
+      "price": 85,
+      "rating": 4.7,
+      "reviewsCount": 590,
+      "likes": 220,
+      "updated": "2026-01-21",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Provision reproducible cloud networks, databases and clusters declaratively using Terraform.",
+      "learn": [
+        "Write modular Terraform configurations",
+        "Manage remote state safely",
+        "Review plans in CI pipelines"
+      ],
+      "syllabus": [
+        {
+          "module": "1. HCL & Providers",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "2. State & Modules",
+          "lessons": 13,
+          "duration": "6 h"
+        },
+        {
+          "module": "3. Production IaC",
+          "lessons": 13,
+          "duration": "6 h"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "AWS Cloud Practitioner Foundations",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "beginner",
+      "hours": 16,
+      "lessons": 36,
+      "price": 55,
+      "rating": 4.7,
+      "reviewsCount": 1150,
+      "likes": 290,
+      "updated": "2026-01-20",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Learn core cloud services including EC2, S3, IAM, VPC networking and serverless functions.",
+      "learn": [
+        "Configure IAM roles and least privilege",
+        "Host static and containerized workloads",
+        "Estimate and monitor cloud costs"
+      ],
+      "syllabus": [
+        {
+          "module": "1. IAM & VPC",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Compute & Storage",
+          "lessons": 12,
+          "duration": "6 h"
+        },
+        {
+          "module": "3. Monitoring & Billing",
+          "lessons": 12,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Observability: Prometheus & Grafana",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "advanced",
+      "hours": 14,
+      "lessons": 32,
+      "price": 75,
+      "rating": 4.8,
+      "reviewsCount": 430,
+      "likes": 180,
+      "updated": "2026-01-19",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Instrument microservices with metrics, logs and traces, and build actionable Grafana alerts.",
+      "learn": [
+        "Scrape metrics with Prometheus",
+        "Query time-series data with PromQL",
+        "Design SLO dashboards in Grafana"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Metrics collection",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. PromQL",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Alerting",
+          "lessons": 10,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Nginx & Reverse Proxy Configuration",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "intermediate",
+      "hours": 9,
+      "lessons": 22,
+      "price": 45,
+      "rating": 4.6,
+      "reviewsCount": 510,
+      "likes": 160,
+      "updated": "2026-01-18",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Configure TLS termination, load balancing, caching and gzip/brotli compression with Nginx.",
+      "learn": [
+        "Set up HTTPS with Let's Encrypt",
+        "Load-balance upstream backends",
+        "Configure HTTP caching headers"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Virtual hosts & TLS",
+          "lessons": 8,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. Load balancing",
+          "lessons": 7,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. Caching & tuning",
+          "lessons": 7,
+          "duration": "3 h"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Network Security & Firewalls",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "beginner",
+      "hours": 12,
+      "lessons": 28,
+      "price": 49,
+      "rating": 4.7,
+      "reviewsCount": 620,
+      "likes": 185,
+      "updated": "2026-01-17",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Understand TCP/IP security, TLS handshakes, VPN tunnels and firewall rule design.",
+      "learn": [
+        "Inspect network packets with Wireshark",
+        "Configure stateful firewall rules",
+        "Verify TLS certificates and ciphers"
+      ],
+      "syllabus": [
+        {
+          "module": "1. TCP/IP & DNS security",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. TLS & VPNs",
+          "lessons": 9,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. Traffic analysis",
+          "lessons": 9,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Applied Cryptography for Developers",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "intermediate",
+      "hours": 14,
+      "lessons": 32,
+      "price": 69,
+      "rating": 4.8,
+      "reviewsCount": 480,
+      "likes": 210,
+      "updated": "2026-01-16",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Use hashing, symmetric/asymmetric encryption, digital signatures and JWTs safely in applications.",
+      "learn": [
+        "Hash passwords with Argon2/bcrypt",
+        "Sign and verify tokens properly",
+        "Avoid broken cryptographic primitives"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Hashing & KDFs",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Encryption & Keys",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Signatures & PKI",
+          "lessons": 11,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Penetration Testing Fundamentals",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "advanced",
+      "hours": 22,
+      "lessons": 50,
+      "price": 89,
+      "rating": 4.9,
+      "reviewsCount": 790,
+      "likes": 330,
+      "updated": "2026-01-15",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Learn structured reconnaissance, vulnerability assessment and ethical exploitation in isolated labs.",
+      "learn": [
+        "Perform service enumeration",
+        "Test web apps with Burp Suite",
+        "Write clear remediation reports"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Reconnaissance",
+          "lessons": 16,
+          "duration": "7 h"
+        },
+        {
+          "module": "2. Web & API testing",
+          "lessons": 18,
+          "duration": "8 h"
+        },
+        {
+          "module": "3. Reporting",
+          "lessons": 16,
+          "duration": "7 h"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "OAuth 2.0 & OpenID Connect",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "intermediate",
+      "hours": 10,
+      "lessons": 24,
+      "price": 59,
+      "rating": 4.8,
+      "reviewsCount": 560,
+      "likes": 195,
+      "updated": "2026-01-14",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Implement Authorization Code Flow with PKCE, refresh token rotation and single sign-on.",
+      "learn": [
+        "Implement Auth Code + PKCE",
+        "Store tokens safely in browsers",
+        "Integrate social and enterprise SSO"
+      ],
+      "syllabus": [
+        {
+          "module": "1. OAuth 2.0 flows",
+          "lessons": 8,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. PKCE & SPA security",
+          "lessons": 8,
+          "duration": "4 h"
+        },
+        {
+          "module": "3. OpenID Connect",
+          "lessons": 8,
+          "duration": "3 h"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Container & Kubernetes Security",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "advanced",
+      "hours": 15,
+      "lessons": 34,
+      "price": 79,
+      "rating": 4.7,
+      "reviewsCount": 410,
+      "likes": 170,
+      "updated": "2026-01-13",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Harden container images, scan for CVEs, enforce RBAC policies and isolate cluster workloads.",
+      "learn": [
+        "Run rootless minimal containers",
+        "Scan images for known CVEs",
+        "Configure Kubernetes RBAC & NetworkPolicies"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Image hardening",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Runtime security",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Cluster policies",
+          "lessons": 11,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Secure Coding & Code Review",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "beginner",
+      "hours": 8,
+      "lessons": 20,
+      "price": 39,
+      "rating": 4.6,
+      "reviewsCount": 450,
+      "likes": 150,
+      "updated": "2026-01-12",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Spot injection bugs, path traversal, insecure deserialization and leaked secrets during code reviews.",
+      "learn": [
+        "Validate untrusted input at boundaries",
+        "Prevent secret leaks in Git",
+        "Automate SAST checks in CI"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Input validation",
+          "lessons": 7,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. Secrets & Dependencies",
+          "lessons": 7,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. Review checklist",
+          "lessons": 6,
+          "duration": "2 h"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "title": "Progressive Web Apps & Service Workers",
+      "categoryId": 1,
+      "instructorId": 2,
+      "level": "advanced",
+      "hours": 13,
+      "lessons": 30,
+      "price": 65,
+      "rating": 4.7,
+      "reviewsCount": 530,
+      "likes": 190,
+      "updated": "2026-01-11",
+      "image": "./assets/course-2-640-B00lIuYv.jpg",
+      "summary": "Build offline-capable web applications with Service Workers, Cache Storage and Web App Manifests.",
+      "learn": [
+        "Configure offline caching strategies",
+        "Handle background sync",
+        "Make web apps installable"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Service Worker lifecycle",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Caching patterns",
+          "lessons": 10,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Offline UX",
+          "lessons": 10,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "title": "GraphQL APIs & Client Caching",
+      "categoryId": 1,
+      "instructorId": 1,
+      "level": "intermediate",
+      "hours": 14,
+      "lessons": 32,
+      "price": 65,
+      "rating": 4.6,
+      "reviewsCount": 470,
+      "likes": 175,
+      "updated": "2026-01-10",
+      "image": "./assets/course-1-640-BlUmJX0d.jpg",
+      "summary": "Design strongly typed GraphQL schemas, write queries and mutations and prevent N+1 queries.",
+      "learn": [
+        "Design GraphQL types and resolvers",
+        "Batch database lookups with DataLoader",
+        "Handle errors and pagination"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Schema design",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Resolvers & DataLoader",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Client integration",
+          "lessons": 10,
+          "duration": "4 h"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "title": "Apache Spark & Big Data Processing",
+      "categoryId": 2,
+      "instructorId": 3,
+      "level": "advanced",
+      "hours": 20,
+      "lessons": 44,
+      "price": 85,
+      "rating": 4.7,
+      "reviewsCount": 510,
+      "likes": 200,
+      "updated": "2026-01-09",
+      "image": "./assets/course-3-640-CmRk2whc.jpg",
+      "summary": "Process large-scale partitioned datasets using PySpark DataFrames and Parquet storage.",
+      "learn": [
+        "Transform large datasets with PySpark",
+        "Optimize shuffles and partitioning",
+        "Build reliable ETL jobs"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Spark architecture",
+          "lessons": 14,
+          "duration": "6 h"
+        },
+        {
+          "module": "2. PySpark DataFrames",
+          "lessons": 15,
+          "duration": "7 h"
+        },
+        {
+          "module": "3. Performance tuning",
+          "lessons": 15,
+          "duration": "7 h"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "title": "Time Series Forecasting in Python",
+      "categoryId": 2,
+      "instructorId": 4,
+      "level": "intermediate",
+      "hours": 15,
+      "lessons": 34,
+      "price": 69,
+      "rating": 4.8,
+      "reviewsCount": 440,
+      "likes": 185,
+      "updated": "2026-01-08",
+      "image": "./assets/course-4-640-B1QtHpjb.jpg",
+      "summary": "Analyze trends and seasonality and forecast demand using statistical and gradient-boosted models.",
+      "learn": [
+        "Decompose trend and seasonality",
+        "Validate forecasts without leakage",
+        "Forecast multi-step horizons"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Time series decomposition",
+          "lessons": 11,
+          "duration": "5 h"
+        },
+        {
+          "module": "2. Classical & ML models",
+          "lessons": 12,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Backtesting",
+          "lessons": 11,
+          "duration": "5 h"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "Git Workflows & Release Engineering",
+      "categoryId": 3,
+      "instructorId": 5,
+      "level": "beginner",
+      "hours": 8,
+      "lessons": 20,
+      "price": 35,
+      "rating": 4.9,
+      "reviewsCount": 1410,
+      "likes": 345,
+      "updated": "2026-01-07",
+      "image": "./assets/course-5-640-C8xiNI19.jpg",
+      "summary": "Master interactive rebase, bisect, semantic versioning and clean team branching workflows.",
+      "learn": [
+        "Resolve merge conflicts cleanly",
+        "Use git bisect to find regressions",
+        "Automate semantic releases"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Branching & Rebase",
+          "lessons": 7,
+          "duration": "3 h"
+        },
+        {
+          "module": "2. Debugging history",
+          "lessons": 7,
+          "duration": "3 h"
+        },
+        {
+          "module": "3. Release tags",
+          "lessons": 6,
+          "duration": "2 h"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "title": "Incident Response & Log Forensics",
+      "categoryId": 4,
+      "instructorId": 6,
+      "level": "intermediate",
+      "hours": 13,
+      "lessons": 30,
+      "price": 65,
+      "rating": 4.8,
+      "reviewsCount": 390,
+      "likes": 165,
+      "updated": "2026-01-06",
+      "image": "./assets/course-6-640-4hTmjdPY.jpg",
+      "summary": "Investigate security incidents, reconstruct attack timelines from web and system logs and contain threats.",
+      "learn": [
+        "Correlate web, auth and DNS logs",
+        "Reconstruct incident timelines",
+        "Build incident response runbooks"
+      ],
+      "syllabus": [
+        {
+          "module": "1. Log collection",
+          "lessons": 10,
+          "duration": "4 h"
+        },
+        {
+          "module": "2. Timeline analysis",
+          "lessons": 10,
+          "duration": "5 h"
+        },
+        {
+          "module": "3. Containment",
+          "lessons": 10,
+          "duration": "4 h"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "courseId": 1,
+      "author": "Daria K.",
+      "rating": "5.0",
+      "text": "Clear explanations and great projects. I finished my first responsive site in a week.",
+      "date": "2026-01-18"
+    },
+    {
+      "id": "2",
+      "courseId": 1,
+      "author": "Andrii M.",
+      "rating": "5.0",
+      "text": "The Grid module alone was worth it. Feedback from the instructor was fast and useful.",
+      "date": "2026-01-05"
+    },
+    {
+      "id": "3",
+      "courseId": 2,
+      "author": "Bohdan T.",
+      "rating": "4.8",
+      "text": "Finally understood async/await and Fetch without confusion.",
+      "date": "2026-02-01"
+    },
+    {
+      "id": "4",
+      "courseId": 3,
+      "author": "Kateryna S.",
+      "rating": "5.0",
+      "text": "Great practical pandas exercises.",
+      "date": "2026-01-25"
+    },
+    {
+      "id": "5",
+      "courseId": 4,
+      "author": "Dmytro V.",
+      "rating": "4.7",
+      "text": "Clean explanation of pipelines and validation.",
+      "date": "2026-01-19"
+    },
+    {
+      "id": "6",
+      "courseId": 5,
+      "author": "Oksana L.",
+      "rating": "4.9",
+      "text": "Docker Compose and k8s examples worked out of the box.",
+      "date": "2026-02-04"
+    },
+    {
+      "id": "7",
+      "courseId": 6,
+      "author": "Yurii P.",
+      "rating": "4.8",
+      "text": "Very clear demos of XSS and CSP headers.",
+      "date": "2026-01-14"
+    }
+  ],
+  "enrollments": [
+    {
+      "courseId": 1,
+      "name": "Yuliia Makarcuk",
+      "email": "yuliia_m@gmail.com",
+      "phone": "+380971111111",
+      "level": "beginner",
+      "goals": "",
+      "terms": true,
+      "createdAt": "2026-12-12T05:41:15.126Z",
+      "id": "KrPAPhi4gs0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
